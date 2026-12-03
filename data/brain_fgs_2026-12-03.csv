@@ -1,0 +1,13 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020456,Connor McDavid (EDM) 8.17%,Alex Tuch (WSH) 5.97%,2026-12-03,07:00 PM,WSH @ EDM,Leon Draisaitl,EDM,C,8477934,9.11,998,NA,NA,NA,NA,49,18.6,0.601,23.8,NA,A
+2,2026020457,Wyatt Johnston (DAL) 8.01%,Mikko Rantanen (DAL) 6.08%,2026-12-03,09:00 PM,DAL @ SEA,Jason Robertson,DAL,L,8480027,8.88,1026,NA,NA,NA,NA,54.9,16.2,0.502,20.3,NA,A
+3,2026020459,Kirill Kaprizov (MIN) 8.17%,Joel Eriksson Ek (MIN) 6.42%,2026-12-03,09:00 PM,MIN @ LAK,Matt Boldy,MIN,L,8481557,8.48,1079,NA,NA,NA,NA,53,16,0.493,21.4,NA,B
+4,2026020455,Jack Quinn (BUF) 5.76%,Matt Coronato (CGY) 5.74%,2026-12-03,07:00 PM,BUF @ CGY,Tage Thompson,BUF,C,8479420,8.47,1080,NA,NA,NA,NA,49.8,17,0.483,19.9,NA,B
+5,2026020454,Steven Stamkos (NSH) 7.32%,Frank Nazar (CHI) 6.24%,2026-12-03,07:00 PM,CHI @ NSH,Filip Forsberg,NSH,L,8476887,8.06,1141,NA,NA,NA,NA,56.4,14.3,0.42,19.1,NA,B
+6,2026020453,Andrei Svechnikov (CAR) 7.8%,Seth Jarvis (CAR) 6.4%,2026-12-03,06:00 PM,CBJ @ CAR,Sebastian Aho,CAR,C,8478427,7.94,1159,NA,NA,NA,NA,65.7,12.1,0.371,19.3,NA,B
+7,2026020450,Brock Nelson (COL) 6.3%,Artturi Lehkonen (COL) 6.06%,2026-12-03,06:00 PM,COL @ DET,Alex DeBrincat,DET,R,8479337,7.64,1208,NA,NA,NA,NA,50.4,15.2,0.404,19.1,NA,B
+8,2026020451,Pavel Dorofeyev (NYR) 7.33%,Mika Zibanejad (NYR) 7.24%,2026-12-03,06:00 PM,SJS @ NYR,Macklin Celebrini,SJS,C,8484801,7.35,1261,NA,NA,NA,NA,43,17.1,0.471,21.1,NA,C
+9,2026020449,Timo Meier (NJD) 6.41%,Tim Stützle (OTT) 6.01%,2026-12-03,06:00 PM,NJD @ OTT,Jack Hughes,NJD,C,8481559,7.07,1314,NA,NA,NA,NA,52.8,13.4,0.395,20.7,NA,C
+10,2026020458,Dylan Guenther (UTA) 5.8%,Logan Cooley (UTA) 5.64%,2026-12-03,09:00 PM,UTA @ VGK,Jack Eichel,VGK,C,8478403,6.66,1401,NA,NA,NA,NA,51.6,12.9,0.319,21.7,NA,C
+11,2026020452,Travis Konecny (PHI) 5.27%,Owen Tippett (PHI) 4.81%,2026-12-03,06:30 PM,NYI @ PHI,Bo Horvat,NYI,C,8477500,6.58,1421,NA,NA,NA,NA,47.8,13.8,0.371,20.4,NA,C
+12,2026020448,Sam Reinhart (FLA) 6.39%,Brady Tkachuk (FLA) 5.9%,2026-12-03,06:00 PM,FLA @ TOR,Auston Matthews,TOR,C,8479318,6.51,1435,NA,NA,NA,NA,46.1,14.1,0.419,20.7,NA,C

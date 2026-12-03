@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>NHL First Goalscorer · Record</title><link rel='preconnect' href='https://fonts.googleapis.com'><link href='https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Roboto+Mono&display=swap' rel='stylesheet'><style>
+:root{--bg:#0b0f14;--surface:#131a22;--surface2:#1a232e;--border:#263241;--text:#e6edf3;--muted:#8b98a8;
+--accent:#38bdf8;--accent-bg:#0c2a3a;--gold:#d4af37;--good:#22c55e;--bad:#ef4444;--warn:#f59e0b;
+--mono:'Roboto Mono',monospace;--sans:'IBM Plex Sans',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);padding:24px;max-width:1150px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+h1{font-size:22px;font-weight:600} h1 span{color:var(--accent)} h2{font-size:16px;margin:26px 0 10px;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:.06em}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:14px} nav a.on,nav a:hover{color:var(--accent)}
+.meta{color:var(--muted);font-size:13px;margin-bottom:6px}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0 4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 16px;min-width:150px}
+.card .k{color:var(--muted);font-size:12px} .card .v{font-family:var(--mono);font-size:20px;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:8px;overflow:hidden;font-size:14px}
+th{background:var(--surface2);color:var(--muted);font-weight:500;text-align:left;padding:9px 10px;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+td{padding:9px 10px;border-top:1px solid var(--border);vertical-align:top}
+td.num{font-family:var(--mono);text-align:right} th.num{text-align:right}
+.pick{font-weight:600} .sub{color:var(--muted);font-size:12px}
+.bar{height:6px;background:var(--accent-bg);border-radius:3px;margin-top:5px} .bar i{display:block;height:6px;background:var(--accent);border-radius:3px}
+.tier{font-family:var(--mono);font-size:12px;padding:2px 7px;border-radius:4px;border:1px solid var(--border)}
+.tier.Ap{color:var(--gold);border-color:var(--gold)} .tier.A{color:var(--accent);border-color:var(--accent)} .tier.B{color:var(--text)} .tier.C{color:var(--muted)}
+.W{color:var(--good);font-weight:600} .L{color:var(--bad)} .NG,.VOID{color:var(--muted)}
+details{margin-top:4px} summary{cursor:pointer;color:var(--muted);font-size:12px}
+.alt{font-size:12px;color:var(--muted);margin-top:3px} .dtd{color:var(--warn);font-size:11px;margin-left:6px}
+.empty{background:var(--surface);border:1px dashed var(--border);border-radius:8px;padding:28px;text-align:center;color:var(--muted)}
+footer{margin-top:30px;color:var(--muted);font-size:12px;line-height:1.6}
+</style></head><body><header><h1>NHL <span>First Goalscorer</span></h1><nav><a href='index.html' class=''>Today</a><a href='history.html' class='on'>Record</a></nav></header><h2>Overall</h2><div class='empty'>No graded picks yet.</div><h2>By tier</h2><div class='empty'>No graded picks yet.</div><h2>Calibration (all projected skaters)</h2><div class='empty'>No graded picks yet.</div><h2>Hit rate by rank within game</h2><div class='empty'>No graded picks yet.</div><h2>Graded picks</h2><div class='empty'>No graded picks yet.</div><h2>Model backtest (walk-forward, prior seasons)</h2><table><thead><tr><th>tier</th><th class='num'>n</th><th class='num'>mean pred</th><th class='num'>hit rate</th><th class='num'>breakeven odds</th></tr></thead><tbody><tr><td>&lt;6%</td><td class='num'>70</td><td class='num'>0.05767500</td><td class='num'>0.05714286</td><td class='num'>1650</td></tr><tr><td>6-8%</td><td class='num'>2464</td><td class='num'>0.07244571</td><td class='num'>0.06777597</td><td class='num'>1375</td></tr><tr><td>8-10%</td><td class='num'>1831</td><td class='num'>0.08731144</td><td class='num'>0.08137630</td><td class='num'>1129</td></tr><tr><td>10-12%</td><td class='num'>253</td><td class='num'>0.10669597</td><td class='num'>0.07905138</td><td class='num'>1165</td></tr><tr><td>12%+</td><td class='num'>21</td><td class='num'>0.12704879</td><td class='num'>0.09523810</td><td class='num'>950</td></tr></tbody></table><footer>Model probability = P(team scores first) × P(player scores the team's first goal), from a blend of a regularized logistic model and a usage-weighted goal-share model trained on every game since 2021-22. Lineups are projected from each team's last game plus the injury report, so check confirmed lines before warmups. Fair odds are the no-vig price the model implies. Updated Dec 03 2026 04:37 PM CT.</footer></body></html>
