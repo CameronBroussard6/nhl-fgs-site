@@ -1,1 +1,13 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-03,2026020456,WSH @ EDM,1,Leon Draisaitl,EDM,9.11,998,NA,A,Vasily Podkolzin,2-4,L,NA
+2026-12-03,2026020457,DAL @ SEA,2,Jason Robertson,DAL,8.88,1026,NA,A,Brandon Montour,3-4,L,NA
+2026-12-03,2026020459,MIN @ LAK,3,Matt Boldy,MIN,8.48,1079,NA,B,Max Shabanov,5-3,L,NA
+2026-12-03,2026020455,BUF @ CGY,4,Tage Thompson,BUF,8.47,1080,NA,B,Mattias Samuelsson,4-0,L,NA
+2026-12-03,2026020454,CHI @ NSH,5,Filip Forsberg,NSH,8.06,1141,NA,B,Ross Colton,0-6,L,NA
+2026-12-03,2026020453,CBJ @ CAR,6,Sebastian Aho,CAR,7.94,1159,NA,B,Seth Jarvis,3-2,L,NA
+2026-12-03,2026020450,COL @ DET,7,Alex DeBrincat,DET,7.64,1208,NA,B,Logan O'Connor,4-0,L,NA
+2026-12-03,2026020451,SJS @ NYR,8,Macklin Celebrini,SJS,7.35,1261,NA,C,Mika Zibanejad,3-10,L,NA
+2026-12-03,2026020449,NJD @ OTT,9,Jack Hughes,NJD,7.07,1314,NA,C,Timo Meier,5-1,L,NA
+2026-12-03,2026020458,UTA @ VGK,10,Jack Eichel,VGK,6.66,1401,NA,C,Logan Cooley,1-6,L,NA
+2026-12-03,2026020452,NYI @ PHI,11,Bo Horvat,NYI,6.58,1421,NA,C,Tony DeAngelo,3-2,L,NA
+2026-12-03,2026020448,FLA @ TOR,12,Auston Matthews,TOR,6.51,1435,NA,C,Brad Marchand,2-1,L,NA

@@ -1,5 +1,5 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020463,Beckett Sennecke (ANA) 6.41%,Mikael Granlund (ANA) 5.34%,2026-12-04,09:00 PM,SEA @ ANA,Cutter Gauthier,ANA,L,8483445,9.57,945,NA,NA,NA,NA,56.5,17,0.572,19,NA,A+
-2,2026020462,Jack Quinn (BUF) 6.43%,Jake DeBrusk (VAN) 5.85%,2026-12-04,08:00 PM,BUF @ VAN,Tage Thompson,BUF,C,8479420,9.47,956,NA,NA,NA,NA,55.7,17,0.483,19.9,NA,A
-3,2026020460,Bo Horvat (NYI) 7.57%,Mathew Barzal (NYI) 5.08%,2026-12-04,06:00 PM,SJS @ NYI,Macklin Celebrini,SJS,C,8484801,7.66,1205,NA,NA,NA,NA,44.9,17.1,0.471,21.1,NA,B
-4,2026020461,Frank Nazar (CHI) 6.37%,Dylan Holloway (STL) 6.27%,2026-12-04,07:00 PM,CHI @ STL,Jimmy Snuggerud,STL,R,8483516,6.4,1462,NA,NA,NA,NA,55.5,11.5,0.363,17.7,NA,C
+1,2026020463,Beckett Sennecke (ANA) 6.42%,Mikael Granlund (ANA) 5.35%,2026-12-04,09:00 PM,SEA @ ANA,Cutter Gauthier,ANA,L,8483445,9.59,943,NA,NA,NA,NA,56.6,17,0.572,19,NA,A+
+2,2026020462,Jack Quinn (BUF) 5.99%,Jake DeBrusk (VAN) 5.89%,2026-12-04,08:00 PM,BUF @ VAN,Tage Thompson,BUF,C,8479420,8.59,1064,NA,NA,NA,NA,55.4,15.5,0.478,19.6,NA,A
+3,2026020460,Bo Horvat (NYI) 7.5%,Mathew Barzal (NYI) 4.93%,2026-12-04,06:00 PM,SJS @ NYI,Macklin Celebrini,SJS,C,8484801,7.84,1176,NA,NA,NA,NA,45.2,17.4,0.477,20.8,NA,B
+4,2026020461,Dylan Holloway (STL) 6.34%,Roman Kantserov (CHI) 5.7%,2026-12-04,07:00 PM,CHI @ STL,Jimmy Snuggerud,STL,R,8483516,6.48,1443,NA,NA,NA,NA,56.2,11.5,0.363,17.7,NA,C
