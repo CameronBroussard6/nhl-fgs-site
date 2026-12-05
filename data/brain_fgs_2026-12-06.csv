@@ -1,7 +1,7 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
 1,2026020479,Connor McDavid (EDM) 9.65%,Roman Kantserov (CHI) 5.79%,2026-12-06,06:00 PM,EDM @ CHI,Leon Draisaitl,EDM,C,8477934,10.68,837,NA,NA,NA,NA,55.5,19.3,0.606,23.2,NA,A+
-2,2026020480,Kyle Connor (WPG) 7.98%,Beckett Sennecke (ANA) 6.07%,2026-12-06,07:00 PM,WPG @ ANA,Cutter Gauthier,ANA,L,8483445,9.06,1004,NA,NA,NA,NA,53.5,17,0.572,19,NA,A
-3,2026020481,Jordan Eberle (SEA) 5.61%,Jack Quinn (BUF) 5.47%,2026-12-06,07:00 PM,BUF @ SEA,Tage Thompson,BUF,C,8479420,7.84,1175,NA,NA,NA,NA,50.6,15.5,0.478,19.6,NA,B
-4,2026020476,Rickard Rakell (PIT) 6.86%,Evgeni Malkin (PIT) 6.41%,2026-12-06,02:00 PM,SJS @ PIT,Macklin Celebrini,SJS,C,8484801,7.48,1236,NA,NA,NA,NA,43.1,17.4,0.477,20.8,NA,C
+2,2026020480,Kyle Connor (WPG) 7.98%,Beckett Sennecke (ANA) 6.12%,2026-12-06,07:00 PM,WPG @ ANA,Cutter Gauthier,ANA,L,8483445,9.13,995,NA,NA,NA,NA,53.5,17.1,0.572,19,NA,A
+3,2026020481,Jack Quinn (BUF) 5.62%,Jordan Eberle (SEA) 5.61%,2026-12-06,07:00 PM,BUF @ SEA,Tage Thompson,BUF,C,8479420,8.08,1138,NA,NA,NA,NA,50.6,16,0.478,19.6,NA,B
+4,2026020476,Rickard Rakell (PIT) 6.83%,Evgeni Malkin (PIT) 6.39%,2026-12-06,02:00 PM,SJS @ PIT,Macklin Celebrini,SJS,C,8484801,7.72,1195,NA,NA,NA,NA,43.4,17.8,0.483,21.4,NA,B
 5,2026020477,Steven Stamkos (NSH) 6.67%,Jimmy Snuggerud (STL) 6.02%,2026-12-06,04:00 PM,NSH @ STL,Filip Forsberg,NSH,L,8476887,6.68,1397,NA,NA,NA,NA,50,13.4,0.415,18.6,NA,C
 6,2026020478,Tim Stützle (OTT) 6.07%,Dylan Larkin (MTL) 6.01%,2026-12-06,06:00 PM,OTT @ MTL,Cole Caufield,MTL,R,8481540,6.46,1448,NA,NA,NA,NA,51,12.7,0.478,18.4,NA,C
