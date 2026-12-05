@@ -1,5 +1,8 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
 20262027,2026-12-04,2026020460,regular,SJS @ NYI,3-2,Emil Heineman,NYI,L,P1 08:22
+20262027,2026-12-04,2026020461,regular,CHI @ STL,0-3,Jimmy Snuggerud,STL,R,P1 11:28
+20262027,2026-12-04,2026020462,regular,BUF @ VAN,6-4,Konsta Helenius,BUF,C,P1 08:11
+20262027,2026-12-04,2026020463,regular,SEA @ ANA,4-7,Drew Helleson,ANA,D,P1 04:42
 20262027,2026-12-03,2026020448,regular,FLA @ TOR,2-1,Brad Marchand,FLA,L,P1 01:37
 20262027,2026-12-03,2026020449,regular,NJD @ OTT,5-1,Timo Meier,NJD,R,P1 09:49
 20262027,2026-12-03,2026020450,regular,COL @ DET,4-0,Logan O'Connor,COL,R,P1 05:16

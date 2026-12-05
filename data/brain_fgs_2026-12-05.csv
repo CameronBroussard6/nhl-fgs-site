@@ -1,12 +1,12 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020475,Wyatt Johnston (DAL) 8.71%,Mikko Rantanen (DAL) 6.86%,2026-12-05,09:00 PM,DAL @ VAN,Jason Robertson,DAL,L,8480027,9.77,924,NA,NA,NA,NA,60,16.3,0.507,20.1,NA,A+
-2,2026020473,Kirill Kaprizov (MIN) 8.32%,Joel Eriksson Ek (MIN) 6.58%,2026-12-05,07:00 PM,PHI @ MIN,Matt Boldy,MIN,L,8481557,8.46,1082,NA,NA,NA,NA,57.9,14.6,0.498,21.1,NA,B
-3,2026020471,Seth Jarvis (CAR) 6.89%,Jackson Blake (CAR) 6.49%,2026-12-05,06:00 PM,TOR @ CAR,Sebastian Aho,CAR,C,8478427,8.22,1117,NA,NA,NA,NA,65.5,12.6,0.367,19.9,NA,B
-4,2026020469,Nikita Kucherov (TBL) 7.75%,Tim Stützle (OTT) 6.08%,2026-12-05,06:00 PM,TBL @ OTT,Jake Guentzel,TBL,C,8477404,7.75,1190,NA,NA,NA,NA,51,15.2,0.447,20.6,NA,B
-5,2026020472,Jack Eichel (VGK) 7.26%,William Karlsson (VGK) 5.45%,2026-12-05,06:00 PM,WPG @ VGK,Kyle Connor,WPG,L,8478398,7.56,1222,NA,NA,NA,NA,44.1,17.2,0.52,22,NA,B
-6,2026020464,Morgan Geekie (BOS) 6.14%,Lucas Raymond (DET) 5.87%,2026-12-05,12:00 PM,DET @ BOS,Alex DeBrincat,DET,R,8479337,7.4,1251,NA,NA,NA,NA,48.7,15.2,0.4,19,NA,C
-7,2026020466,Steven Stamkos (NSH) 7.06%,Adam Fantilli (CBJ) 5.39%,2026-12-05,01:00 PM,CBJ @ NSH,Filip Forsberg,NSH,L,8476887,7.08,1313,NA,NA,NA,NA,53,13.4,0.415,18.6,NA,C
-8,2026020467,Timo Meier (NJD) 6.44%,Rickard Rakell (PIT) 5.52%,2026-12-05,02:00 PM,NJD @ PIT,Jack Hughes,NJD,C,8481559,7,1329,NA,NA,NA,NA,54.2,12.9,0.403,20.7,NA,C
+1,2026020475,Wyatt Johnston (DAL) 8.61%,Mikko Rantanen (DAL) 6.79%,2026-12-05,09:00 PM,DAL @ VAN,Jason Robertson,DAL,L,8480027,9.66,935,NA,NA,NA,NA,59.3,16.3,0.507,20.1,NA,A+
+2,2026020469,Tim Stützle (OTT) 6.08%,Brayden Point (TBL) 5.55%,2026-12-05,06:00 PM,TBL @ OTT,Jake Guentzel,TBL,C,8477404,8.78,1039,NA,NA,NA,NA,51,17.2,0.447,20.6,NA,A
+3,2026020473,Kirill Kaprizov (MIN) 8.32%,Joel Eriksson Ek (MIN) 6.58%,2026-12-05,07:00 PM,PHI @ MIN,Matt Boldy,MIN,L,8481557,8.46,1082,NA,NA,NA,NA,57.9,14.6,0.498,21.1,NA,B
+4,2026020471,Seth Jarvis (CAR) 6.89%,Jackson Blake (CAR) 6.49%,2026-12-05,06:00 PM,TOR @ CAR,Sebastian Aho,CAR,C,8478427,8.22,1117,NA,NA,NA,NA,65.5,12.6,0.367,19.9,NA,B
+5,2026020472,Jack Eichel (VGK) 7.26%,William Karlsson (VGK) 5.45%,2026-12-05,06:00 PM,WPG @ VGK,Kyle Connor,WPG,L,8478398,7.89,1168,NA,NA,NA,NA,44.1,17.9,0.52,22,NA,B
+6,2026020467,Timo Meier (NJD) 6.93%,Nico Hischier (NJD) 5.79%,2026-12-05,02:00 PM,NJD @ PIT,Jack Hughes,NJD,C,8481559,7.55,1224,NA,NA,NA,NA,54.2,13.9,0.403,20.7,NA,B
+7,2026020464,Morgan Geekie (BOS) 6.14%,Lucas Raymond (DET) 5.9%,2026-12-05,12:00 PM,DET @ BOS,Alex DeBrincat,DET,R,8479337,7.44,1245,NA,NA,NA,NA,48.7,15.3,0.4,19,NA,C
+8,2026020466,Steven Stamkos (NSH) 7.06%,Adam Fantilli (CBJ) 5.39%,2026-12-05,01:00 PM,CBJ @ NSH,Filip Forsberg,NSH,L,8476887,7.08,1313,NA,NA,NA,NA,53,13.4,0.415,18.6,NA,C
 9,2026020470,Brock Nelson (COL) 6.21%,Artturi Lehkonen (COL) 6.04%,2026-12-05,06:00 PM,COL @ NYR,Mika Zibanejad,NYR,C,8476459,6.87,1355,NA,NA,NA,NA,48.4,14.2,0.355,20.4,NA,C
 10,2026020468,Matt Coronato (CGY) 5.18%,Ryan Leonard (WSH) 5.13%,2026-12-05,02:30 PM,WSH @ CGY,Alex Tuch,WSH,R,8477949,6.55,1426,NA,NA,NA,NA,53.3,12.3,0.432,19.8,NA,C
 11,2026020474,Logan Cooley (UTA) 6.02%,Artemi Panarin (LAK) 5.81%,2026-12-05,09:00 PM,UTA @ LAK,Dylan Guenther,UTA,R,8482699,6.44,1452,NA,NA,NA,NA,51.7,12.5,0.396,18.3,NA,C
