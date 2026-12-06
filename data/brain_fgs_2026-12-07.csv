@@ -1,5 +1,5 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020483,Brayden Point (TBL) 6.23%,Adam Fantilli (CBJ) 4.64%,2026-12-07,06:00 PM,CBJ @ TBL,Jake Guentzel,TBL,C,8477404,9.87,913,NA,NA,NA,NA,57.6,17.2,0.442,20.1,NA,A+
+1,2026020483,Brayden Point (TBL) 6.22%,Adam Fantilli (CBJ) 4.64%,2026-12-07,06:00 PM,CBJ @ TBL,Jake Guentzel,TBL,C,8477404,9.88,912,NA,NA,NA,NA,57.6,17.2,0.442,20.1,NA,A+
 2,2026020484,Mika Zibanejad (NYR) 6.63%,Timo Meier (NJD) 6.09%,2026-12-07,06:00 PM,NJD @ NYR,Jack Hughes,NJD,C,8481559,7.05,1318,NA,NA,NA,NA,54,13.1,0.423,20.5,NA,C
-3,2026020485,Ryan Leonard (WSH) 5.45%,Brock Boeser (VAN) 5.15%,2026-12-07,08:00 PM,WSH @ VAN,Alex Tuch,WSH,R,8477949,6.97,1334,NA,NA,NA,NA,59.2,11.8,0.427,18.9,NA,C
+3,2026020485,Ryan Leonard (WSH) 5.48%,Brock Boeser (VAN) 5.16%,2026-12-07,08:00 PM,WSH @ VAN,Alex Tuch,WSH,R,8477949,7,1328,NA,NA,NA,NA,59.5,11.8,0.427,18.9,NA,C
 4,2026020482,Artturi Lehkonen (COL) 6.01%,Brock Nelson (COL) 5.98%,2026-12-07,12:00 PM,COL @ NYI,Martin Necas,COL,C,8480039,6.02,1560,NA,NA,NA,NA,55.1,10.9,0.398,19.5,NA,C
