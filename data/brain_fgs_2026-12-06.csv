@@ -1,7 +1,7 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
 1,2026020479,Connor McDavid (EDM) 9.71%,Roman Kantserov (CHI) 5.86%,2026-12-06,06:00 PM,EDM @ CHI,Leon Draisaitl,EDM,C,8477934,10.74,831,NA,NA,NA,NA,55.8,19.3,0.606,23.2,NA,A+
-2,2026020480,Kyle Connor (WPG) 7.9%,Beckett Sennecke (ANA) 5.84%,2026-12-06,07:00 PM,WPG @ ANA,Cutter Gauthier,ANA,L,8483445,8.85,1029,NA,NA,NA,NA,54.2,16.4,0.576,18.7,NA,A
+2,2026020480,Kyle Connor (WPG) 7.8%,Beckett Sennecke (ANA) 5.89%,2026-12-06,07:00 PM,WPG @ ANA,Cutter Gauthier,ANA,L,8483445,8.94,1019,NA,NA,NA,NA,54.7,16.4,0.576,18.7,NA,A
 3,2026020481,Jack Quinn (BUF) 5.57%,Jordan Eberle (SEA) 5.42%,2026-12-06,07:00 PM,BUF @ SEA,Tage Thompson,BUF,C,8479420,7.84,1175,NA,NA,NA,NA,51.3,15.3,0.473,19.3,NA,B
-4,2026020476,Rickard Rakell (PIT) 6.83%,Evgeni Malkin (PIT) 6.39%,2026-12-06,02:00 PM,SJS @ PIT,Macklin Celebrini,SJS,C,8484801,7.72,1195,NA,NA,NA,NA,43.4,17.8,0.483,21.4,NA,B
-5,2026020477,Filip Forsberg (NSH) 6.57%,Steven Stamkos (NSH) 6.56%,2026-12-06,04:00 PM,NSH @ STL,Jimmy Snuggerud,STL,R,8483516,6.8,1370,NA,NA,NA,NA,50.9,13.4,0.383,18.3,NA,C
-6,2026020478,Tim Stützle (OTT) 6.07%,Dylan Larkin (MTL) 6.01%,2026-12-06,06:00 PM,OTT @ MTL,Cole Caufield,MTL,R,8481540,6.46,1448,NA,NA,NA,NA,51,12.7,0.478,18.4,NA,C
+4,2026020476,Rickard Rakell (PIT) 6.86%,Evgeni Malkin (PIT) 6.25%,2026-12-06,02:00 PM,SJS @ PIT,Macklin Celebrini,SJS,C,8484801,7.8,1182,NA,NA,NA,NA,43.8,17.8,0.483,21.4,NA,B
+5,2026020477,Jimmy Snuggerud (STL) 6.8%,Steven Stamkos (NSH) 6.43%,2026-12-06,04:00 PM,NSH @ STL,Filip Forsberg,NSH,L,8476887,6.93,1343,NA,NA,NA,NA,49.2,14.1,0.422,18.8,NA,C
+6,2026020478,Tim Stützle (OTT) 5.87%,Dylan Larkin (MTL) 5.86%,2026-12-06,06:00 PM,OTT @ MTL,Cole Caufield,MTL,R,8481540,6.24,1503,NA,NA,NA,NA,51.3,12.2,0.473,17.9,NA,C

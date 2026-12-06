@@ -1,4 +1,13 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-05,2026020469,TBL @ OTT,1,Jake Guentzel,TBL,8.78,1039,NA,A,Tyler Kleven,0-4,L,NA
+2026-12-05,2026020471,TOR @ CAR,2,Sebastian Aho,CAR,8.22,1117,NA,B,Nick Paul,3-4,L,NA
+2026-12-05,2026020472,WPG @ VGK,3,Kyle Connor,WPG,7.6,1216,NA,B,Mark Scheifele,2-3,L,NA
+2026-12-05,2026020464,DET @ BOS,4,Alex DeBrincat,DET,7.44,1245,NA,C,Andrew Copp,3-6,L,NA
+2026-12-05,2026020466,CBJ @ NSH,5,Filip Forsberg,NSH,7.08,1313,NA,C,Filip Forsberg,2-1,W,NA
+2026-12-05,2026020470,COL @ NYR,6,Mika Zibanejad,NYR,7.04,1321,NA,C,Brent Burns,4-3,L,NA
+2026-12-05,2026020467,NJD @ PIT,7,Jack Hughes,NJD,7,1329,NA,C,Jack Hughes,7-4,W,NA
+2026-12-05,2026020468,WSH @ CGY,8,Alex Tuch,WSH,6.55,1426,NA,C,Pierre-Luc Dubois,10-3,L,NA
+2026-12-05,2026020465,FLA @ MTL,9,Cole Caufield,MTL,6.17,1522,NA,C,Sam Reinhart,2-4,L,NA
 2026-12-04,2026020463,SEA @ ANA,1,Cutter Gauthier,ANA,9.59,943,NA,A+,Drew Helleson,4-7,L,NA
 2026-12-04,2026020462,BUF @ VAN,2,Tage Thompson,BUF,8.59,1064,NA,A,Konsta Helenius,6-4,L,NA
 2026-12-04,2026020460,SJS @ NYI,3,Macklin Celebrini,SJS,7.84,1176,NA,B,Emil Heineman,3-2,L,NA
