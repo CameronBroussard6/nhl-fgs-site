@@ -1,4 +1,8 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-06,2026020479,EDM @ CHI,1,Leon Draisaitl,EDM,10.74,831,NA,A+,Frank Nazar,4-2,L,NA
+2026-12-06,2026020476,SJS @ PIT,2,Macklin Celebrini,SJS,7.97,1154,NA,B,Rutger McGroarty,2-3,L,NA
+2026-12-06,2026020477,NSH @ STL,3,Filip Forsberg,NSH,6.93,1343,NA,C,Steven Stamkos,4-5,L,NA
+2026-12-06,2026020478,OTT @ MTL,4,Cole Caufield,MTL,6.51,1436,NA,C,Nick Suzuki,2-1,L,NA
 2026-12-05,2026020475,DAL @ VAN,1,Jason Robertson,DAL,9.66,935,NA,A+,Miro Heiskanen,5-2,L,NA
 2026-12-05,2026020469,TBL @ OTT,2,Jake Guentzel,TBL,8.78,1039,NA,A,Tyler Kleven,0-4,L,NA
 2026-12-05,2026020473,PHI @ MIN,3,Matt Boldy,MIN,8.46,1082,NA,B,Max Shabanov,1-2,L,NA
