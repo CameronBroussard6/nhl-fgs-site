@@ -1,5 +1,8 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
-2026-12-07,2026020482,COL @ NYI,1,Martin Necas,COL,6.02,1560,NA,C,Nazem Kadri,2-1,L,NA
+2026-12-07,2026020483,CBJ @ TBL,1,Jake Guentzel,TBL,9.88,912,NA,A+,Charlie Coyle,3-2,L,NA
+2026-12-07,2026020484,NJD @ NYR,2,Jack Hughes,NJD,7.6,1216,NA,B,Nico Hischier,9-2,L,NA
+2026-12-07,2026020485,WSH @ VAN,3,Alex Tuch,WSH,7,1328,NA,C,Ryan Leonard,4-2,L,NA
+2026-12-07,2026020482,COL @ NYI,4,Martin Necas,COL,6.02,1560,NA,C,Nazem Kadri,2-1,L,NA
 2026-12-06,2026020479,EDM @ CHI,1,Leon Draisaitl,EDM,10.74,831,NA,A+,Frank Nazar,4-2,L,NA
 2026-12-06,2026020480,WPG @ ANA,2,Cutter Gauthier,ANA,8.94,1019,NA,A,Morgan Barron,3-4,L,NA
 2026-12-06,2026020476,SJS @ PIT,3,Macklin Celebrini,SJS,7.97,1154,NA,B,Rutger McGroarty,2-3,L,NA

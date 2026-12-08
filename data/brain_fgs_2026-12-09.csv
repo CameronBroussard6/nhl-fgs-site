@@ -1,4 +1,4 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
 1,2026020497,Wyatt Johnston (DAL) 8.49%,Mikko Rantanen (DAL) 7.24%,2026-12-09,06:30 PM,TOR @ DAL,Jason Robertson,DAL,L,8480027,9.51,951,NA,NA,NA,NA,58.6,16.3,0.501,19.6,NA,A+
 2,2026020498,Artemi Panarin (LAK) 6.68%,Adrian Kempe (LAK) 6.16%,2026-12-09,08:30 PM,SJS @ LAK,Macklin Celebrini,SJS,C,8484801,7.71,1198,NA,NA,NA,NA,43.7,17.6,0.478,21.4,NA,B
-3,2026020496,Alex DeBrincat (DET) 6.62%,Timo Meier (NJD) 6.51%,2026-12-09,06:00 PM,DET @ NJD,Jack Hughes,NJD,C,8481559,7.57,1221,NA,NA,NA,NA,55.6,13.6,0.423,20.5,NA,B
+3,2026020496,Alex DeBrincat (DET) 6.57%,Timo Meier (NJD) 6.38%,2026-12-09,06:00 PM,DET @ NJD,Jack Hughes,NJD,C,8481559,7.3,1270,NA,NA,NA,NA,55.9,13.1,0.418,20.4,NA,C

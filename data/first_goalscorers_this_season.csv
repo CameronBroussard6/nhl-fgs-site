@@ -1,5 +1,8 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
 20262027,2026-12-07,2026020482,regular,COL @ NYI,2-1,Nazem Kadri,COL,C,P2 01:40
+20262027,2026-12-07,2026020483,regular,CBJ @ TBL,3-2,Charlie Coyle,CBJ,C,P1 07:45
+20262027,2026-12-07,2026020484,regular,NJD @ NYR,9-2,Nico Hischier,NJD,C,P1 16:12
+20262027,2026-12-07,2026020485,regular,WSH @ VAN,4-2,Ryan Leonard,WSH,R,P2 03:57
 20262027,2026-12-06,2026020476,regular,SJS @ PIT,2-3,Rutger McGroarty,PIT,R,P1 11:59
 20262027,2026-12-06,2026020477,regular,NSH @ STL,4-5,Steven Stamkos,NSH,C,P1 08:08
 20262027,2026-12-06,2026020478,regular,OTT @ MTL,2-1,Nick Suzuki,MTL,C,P1 16:42
