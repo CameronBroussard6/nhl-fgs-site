@@ -1,9 +1,9 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
 1,2026020492,Mark Scheifele (WPG) 6.01%,Gabriel Vilardi (WPG) 5.11%,2026-12-08,06:00 PM,PHI @ WPG,Kyle Connor,WPG,L,8478398,9.04,1007,NA,NA,NA,NA,52.4,17.3,0.509,22.2,NA,A
-2,2026020495,Jordan Eberle (SEA) 5.51%,Matty Beniers (SEA) 5.23%,2026-12-08,09:00 PM,SEA @ SJS,Macklin Celebrini,SJS,C,8484801,8.99,1012,NA,NA,NA,NA,51,17.6,0.478,21.4,NA,A
+2,2026020495,Jordan Eberle (SEA) 5.62%,Matty Beniers (SEA) 5.33%,2026-12-08,09:00 PM,SEA @ SJS,Macklin Celebrini,SJS,C,8484801,8.99,1012,NA,NA,NA,NA,51,17.6,0.478,21.4,NA,A
 3,2026020494,Leon Draisaitl (EDM) 8.13%,Kirill Kaprizov (MIN) 8.02%,2026-12-08,07:00 PM,EDM @ MIN,Matt Boldy,MIN,L,8481557,8.21,1117,NA,NA,NA,NA,56.5,14.6,0.493,20.9,NA,B
 4,2026020490,Seth Jarvis (CAR) 6.88%,Jackson Blake (CAR) 6.7%,2026-12-08,06:00 PM,NYR @ CAR,Sebastian Aho,CAR,C,8478427,8.14,1129,NA,NA,NA,NA,65.4,12.5,0.363,20.4,NA,B
-5,2026020487,Tim Stützle (OTT) 6.01%,Beckett Sennecke (ANA) 5.48%,2026-12-08,06:00 PM,ANA @ OTT,Cutter Gauthier,ANA,L,8483445,7.92,1163,NA,NA,NA,NA,50.4,15.7,0.57,18.3,NA,B
+5,2026020487,Tim Stützle (OTT) 6%,Beckett Sennecke (ANA) 5.48%,2026-12-08,06:00 PM,ANA @ OTT,Cutter Gauthier,ANA,L,8483445,7.92,1163,NA,NA,NA,NA,50.4,15.7,0.57,18.3,NA,B
 6,2026020493,Steven Stamkos (NSH) 6.75%,Matt Coronato (CGY) 5.45%,2026-12-08,07:00 PM,NSH @ CGY,Filip Forsberg,NSH,L,8476887,7.12,1305,NA,NA,NA,NA,50.5,14.1,0.417,19,NA,C
 7,2026020489,Sidney Crosby (PIT) 6.54%,Evgeni Malkin (PIT) 6.37%,2026-12-08,06:30 PM,CHI @ PIT,Rickard Rakell,PIT,R,8476483,6.91,1348,NA,NA,NA,NA,59.6,11.6,0.335,18.8,NA,C
 8,2026020486,Cole Caufield (MTL) 6.34%,Nick Suzuki (MTL) 6.05%,2026-12-08,06:00 PM,VGK @ MTL,Jack Eichel,VGK,C,8478403,6.58,1420,NA,NA,NA,NA,51.1,12.9,0.322,21.9,NA,C
