@@ -1,10 +1,14 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
 2026-12-08,2026020492,PHI @ WPG,1,Kyle Connor,WPG,9.04,1007,NA,A,Mark Scheifele,3-4,L,NA
-2026-12-08,2026020490,NYR @ CAR,2,Sebastian Aho,CAR,8.14,1129,NA,B,Sebastian Aho,0-6,W,NA
-2026-12-08,2026020487,ANA @ OTT,3,Cutter Gauthier,ANA,7.92,1163,NA,B,Michael Amadio,1-6,L,NA
-2026-12-08,2026020489,CHI @ PIT,4,Rickard Rakell,PIT,6.91,1348,NA,C,Atley Calvert,3-5,L,NA
-2026-12-08,2026020486,VGK @ MTL,5,Jack Eichel,VGK,6.58,1420,NA,C,Mark Stone,5-3,L,NA
-2026-12-08,2026020488,BOS @ FLA,6,Sam Reinhart,FLA,6.38,1467,NA,C,Matthew Tkachuk,3-7,L,NA
+2026-12-08,2026020495,SEA @ SJS,2,Macklin Celebrini,SJS,8.99,1012,NA,A,Matty Beniers,4-5,L,NA
+2026-12-08,2026020494,EDM @ MIN,3,Matt Boldy,MIN,8.21,1117,NA,B,Mathieu Joseph,5-1,L,NA
+2026-12-08,2026020490,NYR @ CAR,4,Sebastian Aho,CAR,8.14,1129,NA,B,Sebastian Aho,0-6,W,NA
+2026-12-08,2026020487,ANA @ OTT,5,Cutter Gauthier,ANA,7.92,1163,NA,B,Michael Amadio,1-6,L,NA
+2026-12-08,2026020493,NSH @ CGY,6,Filip Forsberg,NSH,7.12,1305,NA,C,Ross Colton,5-6,L,NA
+2026-12-08,2026020489,CHI @ PIT,7,Rickard Rakell,PIT,6.91,1348,NA,C,Atley Calvert,3-5,L,NA
+2026-12-08,2026020486,VGK @ MTL,8,Jack Eichel,VGK,6.58,1420,NA,C,Mark Stone,5-3,L,NA
+2026-12-08,2026020488,BOS @ FLA,9,Sam Reinhart,FLA,6.38,1467,NA,C,Matthew Tkachuk,3-7,L,NA
+2026-12-08,2026020491,COL @ STL,10,Martin Necas,COL,6.23,1506,NA,C,Jimmy Snuggerud,2-5,L,NA
 2026-12-07,2026020483,CBJ @ TBL,1,Jake Guentzel,TBL,9.88,912,NA,A+,Charlie Coyle,3-2,L,NA
 2026-12-07,2026020484,NJD @ NYR,2,Jack Hughes,NJD,7.6,1216,NA,B,Nico Hischier,9-2,L,NA
 2026-12-07,2026020485,WSH @ VAN,3,Alex Tuch,WSH,7,1328,NA,C,Ryan Leonard,4-2,L,NA
