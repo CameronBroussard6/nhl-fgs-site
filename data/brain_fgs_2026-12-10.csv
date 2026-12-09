@@ -1,0 +1,12 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020506,Mark Scheifele (WPG) 6.8%,Roman Kantserov (CHI) 5.64%,2026-12-10,06:00 PM,CHI @ WPG,Kyle Connor,WPG,L,8478398,10.04,896,NA,NA,NA,NA,58,17.3,0.514,22.5,NA,A+
+2,2026020499,Connor McDavid (EDM) 8.33%,Tage Thompson (BUF) 7.61%,2026-12-10,06:00 PM,EDM @ BUF,Leon Draisaitl,EDM,C,8477934,9.22,985,NA,NA,NA,NA,49.4,18.7,0.61,23.2,NA,A
+3,2026020502,David Pastrnak (BOS) 5.85%,Brayden Point (TBL) 5.84%,2026-12-10,06:00 PM,BOS @ TBL,Jake Guentzel,TBL,C,8477404,9.14,994,NA,NA,NA,NA,56.1,16.3,0.438,20.4,NA,A
+4,2026020508,Steven Stamkos (NSH) 7.63%,Brock Boeser (VAN) 5.56%,2026-12-10,08:00 PM,NSH @ VAN,Filip Forsberg,NSH,L,8476887,8.05,1142,NA,NA,NA,NA,55.5,14.5,0.417,19,NA,B
+5,2026020505,Kirill Kaprizov (MIN) 7.7%,Joel Eriksson Ek (MIN) 6.23%,2026-12-10,06:00 PM,MIN @ CBJ,Matt Boldy,MIN,L,8481557,7.88,1168,NA,NA,NA,NA,54.2,14.6,0.493,20.9,NA,B
+6,2026020500,Cole Caufield (MTL) 6.47%,Dylan Larkin (MTL) 6.16%,2026-12-10,06:00 PM,ANA @ MTL,Cutter Gauthier,ANA,L,8483445,7.45,1242,NA,NA,NA,NA,49.9,14.9,0.564,18,NA,C
+7,2026020504,Matt Coronato (CGY) 5.17%,Mathew Barzal (NYI) 4.98%,2026-12-10,06:00 PM,CGY @ NYI,Bo Horvat,NYI,C,8477500,6.91,1348,NA,NA,NA,NA,53,13,0.358,19.8,NA,C
+8,2026020507,Logan Cooley (UTA) 6.53%,Clayton Keller (UTA) 6.05%,2026-12-10,08:00 PM,STL @ UTA,Dylan Guenther,UTA,R,8482699,6.73,1385,NA,NA,NA,NA,55.9,12.1,0.391,17.8,NA,C
+9,2026020503,Sam Reinhart (FLA) 6.16%,Sam Bennett (FLA) 5.55%,2026-12-10,06:00 PM,PIT @ FLA,Brady Tkachuk,FLA,L,8480801,6.58,1420,NA,NA,NA,NA,55.7,11.8,0.384,17,NA,C
+10,2026020509,Ryan Leonard (WSH) 5.2%,Jordan Eberle (SEA) 5.02%,2026-12-10,08:30 PM,WSH @ SEA,Alex Tuch,WSH,R,8477949,6.5,1437,NA,NA,NA,NA,56.2,11.6,0.423,18.7,NA,C
+11,2026020501,Jack Eichel (VGK) 5.98%,Shane Pinto (OTT) 5.2%,2026-12-10,06:00 PM,VGK @ OTT,Tim Stützle,OTT,C,8482116,6.17,1522,NA,NA,NA,NA,49.8,12.4,0.413,19.4,NA,C
