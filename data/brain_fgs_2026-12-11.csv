@@ -1,0 +1,5 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020510,Lucas Raymond (DET) 6.9%,Viktor Arvidsson (DET) 6.16%,2026-12-11,06:00 PM,NYR @ DET,Alex DeBrincat,DET,R,8479337,8.54,1072,NA,NA,NA,NA,57.3,14.9,0.395,19,NA,A
+2,2026020513,Artemi Panarin (LAK) 6.17%,Adrian Kempe (LAK) 5.69%,2026-12-11,09:00 PM,LAK @ SJS,Macklin Celebrini,SJS,C,8484801,8.27,1109,NA,NA,NA,NA,48,17.2,0.473,21.6,NA,B
+3,2026020512,Sebastian Aho (CAR) 7.45%,Seth Jarvis (CAR) 6.69%,2026-12-11,06:00 PM,NYI @ CAR,Andrei Svechnikov,CAR,R,8480830,7.49,1236,NA,NA,NA,NA,67.8,11,0.387,16.3,NA,C
+4,2026020511,Owen Tippett (PHI) 5.05%,Matvei Michkov (PHI) 4.94%,2026-12-11,06:00 PM,CGY @ PHI,Travis Konecny,PHI,R,8478439,5.63,1677,NA,NA,NA,NA,54.4,10.4,0.296,18.5,NA,C
