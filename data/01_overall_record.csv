@@ -1,5 +1,5 @@
 split,n,wins,hit_rate,expected_hits,avg_model_pct,n_priced,units,roi
-All top picks,48,4,0.0833,3.7,7.72,0,0,NA
-#1 pick of the day,6,0,0,0.6,9.67,0,0,NA
-Top 3 picks of the day,18,0,0,1.6,8.76,0,0,NA
-Last 7 days,48,4,0.0833,3.7,7.72,0,0,NA
+All top picks,51,4,0.0784,4,7.76,0,0,NA
+#1 pick of the day,7,0,0,0.7,9.65,0,0,NA
+Top 3 picks of the day,21,0,0,1.8,8.7,0,0,NA
+Last 7 days,51,4,0.0784,4,7.76,0,0,NA

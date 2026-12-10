@@ -1,4 +1,7 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-09,2026020497,TOR @ DAL,1,Jason Robertson,DAL,9.51,951,NA,A+,Tyler Seguin,0-3,L,NA
+2026-12-09,2026020496,DET @ NJD,2,Jack Hughes,NJD,7.86,1172,NA,B,Ben Chiarot,1-7,L,NA
+2026-12-09,2026020498,SJS @ LAK,3,Macklin Celebrini,SJS,7.66,1206,NA,B,Ivar Stenberg,3-6,L,NA
 2026-12-08,2026020492,PHI @ WPG,1,Kyle Connor,WPG,9.04,1007,NA,A,Mark Scheifele,3-4,L,NA
 2026-12-08,2026020495,SEA @ SJS,2,Macklin Celebrini,SJS,8.99,1012,NA,A,Matty Beniers,4-5,L,NA
 2026-12-08,2026020494,EDM @ MIN,3,Matt Boldy,MIN,8.21,1117,NA,B,Mathieu Joseph,5-1,L,NA
