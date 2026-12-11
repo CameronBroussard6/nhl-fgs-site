@@ -1,4 +1,12 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
+20262027,2026-12-10,2026020499,regular,EDM @ BUF,3-1,Connor McDavid,EDM,C,P1 00:23
+20262027,2026-12-10,2026020500,regular,ANA @ MTL,4-3,Beckett Sennecke,ANA,R,P1 08:35
+20262027,2026-12-10,2026020501,regular,VGK @ OTT,2-5,Ivan Barbashev,VGK,L,P1 18:20
+20262027,2026-12-10,2026020502,regular,BOS @ TBL,5-1,Fraser Minten,BOS,C,P1 04:44
+20262027,2026-12-10,2026020503,regular,PIT @ FLA,0-2,Carter Verhaeghe,FLA,C,P3 15:15
+20262027,2026-12-10,2026020504,regular,CGY @ NYI,3-2,Morgan Frost,CGY,C,P1 16:56
+20262027,2026-12-10,2026020505,regular,MIN @ CBJ,4-7,Charlie Coyle,CBJ,C,P1 08:30
+20262027,2026-12-10,2026020506,regular,CHI @ WPG,2-5,Ryan Greene,CHI,C,P1 10:25
 20262027,2026-12-09,2026020496,regular,DET @ NJD,1-7,Ben Chiarot,DET,D,P1 04:21
 20262027,2026-12-09,2026020497,regular,TOR @ DAL,0-3,Tyler Seguin,DAL,C,P2 01:50
 20262027,2026-12-09,2026020498,regular,SJS @ LAK,3-6,Ivar Stenberg,SJS,L,P1 01:46

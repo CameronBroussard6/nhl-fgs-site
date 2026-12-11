@@ -1,4 +1,12 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-10,2026020506,CHI @ WPG,1,Kyle Connor,WPG,9.89,911,NA,A+,Ryan Greene,2-5,L,NA
+2026-12-10,2026020502,BOS @ TBL,2,Jake Guentzel,TBL,9.14,994,NA,A,Fraser Minten,5-1,L,NA
+2026-12-10,2026020499,EDM @ BUF,3,Leon Draisaitl,EDM,8.95,1017,NA,A,Connor McDavid,3-1,L,NA
+2026-12-10,2026020500,ANA @ MTL,4,Cutter Gauthier,ANA,7.45,1242,NA,C,Beckett Sennecke,4-3,L,NA
+2026-12-10,2026020505,MIN @ CBJ,5,Kirill Kaprizov,MIN,7.35,1261,NA,C,Charlie Coyle,4-7,L,NA
+2026-12-10,2026020504,CGY @ NYI,6,Bo Horvat,NYI,6.86,1357,NA,C,Morgan Frost,3-2,L,NA
+2026-12-10,2026020503,PIT @ FLA,7,Brady Tkachuk,FLA,6.58,1420,NA,C,Carter Verhaeghe,0-2,L,NA
+2026-12-10,2026020501,VGK @ OTT,8,Tim Stützle,OTT,6.17,1522,NA,C,Ivan Barbashev,2-5,L,NA
 2026-12-09,2026020497,TOR @ DAL,1,Jason Robertson,DAL,9.51,951,NA,A+,Tyler Seguin,0-3,L,NA
 2026-12-09,2026020496,DET @ NJD,2,Jack Hughes,NJD,7.86,1172,NA,B,Ben Chiarot,1-7,L,NA
 2026-12-09,2026020498,SJS @ LAK,3,Macklin Celebrini,SJS,7.66,1206,NA,B,Ivar Stenberg,3-6,L,NA

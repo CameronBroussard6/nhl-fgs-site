@@ -1,0 +1,14 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020516,Brayden Point (TBL) 6.1%,Rickard Rakell (PIT) 4.75%,2026-12-12,02:30 PM,PIT @ TBL,Jake Guentzel,TBL,C,8477404,9.43,960,NA,NA,NA,NA,56.3,16.8,0.433,21.1,NA,A
+2,2026020523,Wyatt Johnston (DAL) 8.19%,Mikko Rantanen (DAL) 7.02%,2026-12-12,07:00 PM,STL @ DAL,Jason Robertson,DAL,L,8480027,9.3,976,NA,NA,NA,NA,59.2,15.7,0.507,19,NA,A
+3,2026020520,Connor McDavid (EDM) 8.19%,Tim Stützle (OTT) 6.23%,2026-12-12,06:00 PM,EDM @ OTT,Leon Draisaitl,EDM,C,8477934,8.47,1080,NA,NA,NA,NA,47,18.1,0.608,21.9,NA,B
+4,2026020518,Tage Thompson (BUF) 7.65%,Beckett Sennecke (ANA) 6.07%,2026-12-12,06:00 PM,ANA @ BUF,Cutter Gauthier,ANA,L,8483445,8.07,1139,NA,NA,NA,NA,52.1,15.5,0.569,18.3,NA,B
+5,2026020517,Kyle Connor (WPG) 7.73%,Matt Boldy (MIN) 7.71%,2026-12-12,02:30 PM,WPG @ MIN,Kirill Kaprizov,MIN,L,8478864,8.02,1147,NA,NA,NA,NA,56.8,14.1,0.528,21,NA,B
+6,2026020526,Steven Stamkos (NSH) 7.11%,Jonathan Marchessault (NSH) 5.37%,2026-12-12,09:00 PM,NSH @ SEA,Filip Forsberg,NSH,L,8476887,7.6,1215,NA,NA,NA,NA,52,14.6,0.413,19.6,NA,B
+7,2026020521,Lucas Raymond (DET) 5.76%,Brady Tkachuk (FLA) 5.68%,2026-12-12,06:00 PM,FLA @ DET,Alex DeBrincat,DET,R,8479337,7.25,1280,NA,NA,NA,NA,50,14.5,0.391,18.8,NA,C
+8,2026020525,Alex Laferriere (LAK) 6.66%,Adrian Kempe (LAK) 6.43%,2026-12-12,09:00 PM,VAN @ LAK,Artemi Panarin,LAK,L,8478550,7.17,1294,NA,NA,NA,NA,59.3,12.1,0.376,19.4,NA,C
+9,2026020514,Timo Meier (NJD) 6.46%,Nico Hischier (NJD) 6.11%,2026-12-12,12:00 PM,NJD @ BOS,Jack Hughes,NJD,C,8481559,7.11,1306,NA,NA,NA,NA,54.7,13,0.412,19.8,NA,C
+10,2026020522,Logan Cooley (UTA) 6.63%,Clayton Keller (UTA) 6.15%,2026-12-12,06:00 PM,UTA @ CHI,Dylan Guenther,UTA,R,8482699,6.85,1360,NA,NA,NA,NA,57.8,11.9,0.391,17.8,NA,C
+11,2026020519,Jack Eichel (VGK) 6.4%,Mitch Marner (VGK) 5.12%,2026-12-12,06:00 PM,VGK @ TOR,Auston Matthews,TOR,C,8479318,6.62,1411,NA,NA,NA,NA,46.3,14.3,0.416,19.7,NA,C
+12,2026020524,Brock Nelson (COL) 6.09%,Artturi Lehkonen (COL) 5.82%,2026-12-12,08:00 PM,WSH @ COL,Martin Necas,COL,C,8480039,6.39,1465,NA,NA,NA,NA,53.8,11.9,0.4,19.6,NA,C
+13,2026020515,Cole Caufield (MTL) 6.2%,Nick Suzuki (MTL) 5.87%,2026-12-12,12:00 PM,MTL @ CBJ,Dylan Larkin,MTL,C,8477946,6.34,1478,NA,NA,NA,NA,50.4,12.6,0.351,18.1,NA,C
