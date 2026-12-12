@@ -1,7 +1,8 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
 2026-12-11,2026020510,NYR @ DET,1,Alex DeBrincat,DET,8.19,1121,NA,B,Adam Fox,5-4,L,NA
-2026-12-11,2026020512,NYI @ CAR,2,Andrei Svechnikov,CAR,7.42,1247,NA,C,Andrei Svechnikov,2-3,W,NA
-2026-12-11,2026020511,CGY @ PHI,3,Travis Konecny,PHI,5.69,1657,NA,C,Owen Tippett,0-4,L,NA
+2026-12-11,2026020513,LAK @ SJS,2,Macklin Celebrini,SJS,7.66,1206,NA,B,Sam Dickinson,2-5,L,NA
+2026-12-11,2026020512,NYI @ CAR,3,Andrei Svechnikov,CAR,7.42,1247,NA,C,Andrei Svechnikov,2-3,W,NA
+2026-12-11,2026020511,CGY @ PHI,4,Travis Konecny,PHI,5.69,1657,NA,C,Owen Tippett,0-4,L,NA
 2026-12-10,2026020506,CHI @ WPG,1,Kyle Connor,WPG,9.89,911,NA,A+,Ryan Greene,2-5,L,NA
 2026-12-10,2026020502,BOS @ TBL,2,Jake Guentzel,TBL,9.14,994,NA,A,Fraser Minten,5-1,L,NA
 2026-12-10,2026020499,EDM @ BUF,3,Leon Draisaitl,EDM,8.95,1017,NA,A,Connor McDavid,3-1,L,NA
