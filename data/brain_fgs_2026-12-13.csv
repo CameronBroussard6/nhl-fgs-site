@@ -1,5 +1,5 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020530,Brayden Point (TBL) 6.18%,Jimmy Snuggerud (STL) 6.17%,2026-12-13,07:00 PM,TBL @ STL,Jake Guentzel,TBL,C,8477404,8.85,1030,NA,NA,NA,NA,55.4,16,0.428,21.2,NA,A
-2,2026020529,Auston Matthews (TOR) 6.76%,Beckett Sennecke (ANA) 5.94%,2026-12-13,06:00 PM,ANA @ TOR,Cutter Gauthier,ANA,L,8483445,8.3,1105,NA,NA,NA,NA,52.7,15.8,0.573,17.7,NA,B
+1,2026020530,Brayden Point (TBL) 6.24%,Jimmy Snuggerud (STL) 6.05%,2026-12-13,07:00 PM,TBL @ STL,Jake Guentzel,TBL,C,8477404,8.93,1020,NA,NA,NA,NA,55.9,16,0.428,21.2,NA,A
+2,2026020529,Auston Matthews (TOR) 6.64%,Beckett Sennecke (ANA) 5.98%,2026-12-13,06:00 PM,ANA @ TOR,Cutter Gauthier,ANA,L,8483445,8.35,1098,NA,NA,NA,NA,53,15.8,0.573,17.7,NA,B
 3,2026020527,Andrei Svechnikov (CAR) 7.04%,Seth Jarvis (CAR) 6.42%,2026-12-13,12:00 PM,BOS @ CAR,Sebastian Aho,CAR,C,8478427,7.24,1281,NA,NA,NA,NA,64.4,11.3,0.376,20,NA,C
 4,2026020528,J.T. Miller (NYR) 5.67%,Will Cuylle (NYR) 5.4%,2026-12-13,05:00 PM,CBJ @ NYR,Mika Zibanejad,NYR,C,8476459,6.66,1402,NA,NA,NA,NA,51.7,12.9,0.354,19.5,NA,C
