@@ -1,0 +1,6 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020535,Will Smith (SJS) 5.71%,Ivar Stenberg (SJS) 5.38%,2026-12-14,09:00 PM,VAN @ SJS,Macklin Celebrini,SJS,C,8484801,8.78,1039,NA,NA,NA,NA,55.8,15.8,0.463,20.8,NA,A
+2,2026020533,Connor McDavid (EDM) 8.35%,Dylan Larkin (MTL) 6.39%,2026-12-14,06:30 PM,EDM @ MTL,Leon Draisaitl,EDM,C,8477934,8.64,1058,NA,NA,NA,NA,47.9,18.1,0.608,21.9,NA,A
+3,2026020531,Tim Stützle (OTT) 6.4%,Shane Pinto (OTT) 5.87%,2026-12-14,01:00 PM,BUF @ OTT,Tage Thompson,BUF,C,8479420,7.21,1288,NA,NA,NA,NA,45.6,15.8,0.478,20.5,NA,C
+4,2026020534,Brock Nelson (COL) 5.86%,Artturi Lehkonen (COL) 5.6%,2026-12-14,08:00 PM,UTA @ COL,Martin Necas,COL,C,8480039,6.14,1529,NA,NA,NA,NA,54.5,11.3,0.4,19.6,NA,C
+5,2026020532,Sam Reinhart (FLA) 5.79%,Sam Bennett (FLA) 5.29%,2026-12-14,06:00 PM,FLA @ PHI,Brady Tkachuk,FLA,L,8480801,6.1,1538,NA,NA,NA,NA,52.9,11.6,0.379,16.7,NA,C

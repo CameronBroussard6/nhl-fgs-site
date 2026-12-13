@@ -1,4 +1,10 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
+20262027,2026-12-12,2026020514,regular,NJD @ BOS,5-3,Marc McLaughlin,NJD,C,P1 02:56
+20262027,2026-12-12,2026020515,regular,MTL @ CBJ,5-2,Cole Caufield,MTL,R,P1 05:37
+20262027,2026-12-12,2026020516,regular,PIT @ TBL,2-1,Sidney Crosby,PIT,C,P2 14:23
+20262027,2026-12-12,2026020517,regular,WPG @ MIN,1-3,Mark Scheifele,WPG,C,P1 02:36
+20262027,2026-12-12,2026020518,regular,ANA @ BUF,2-3,Peyton Krebs,BUF,C,P1 12:54
+20262027,2026-12-12,2026020522,regular,UTA @ CHI,7-1,Teuvo Teravainen,CHI,C,P1 06:10
 20262027,2026-12-11,2026020510,regular,NYR @ DET,5-4,Adam Fox,NYR,D,P1 03:10
 20262027,2026-12-11,2026020511,regular,CGY @ PHI,0-4,Owen Tippett,PHI,R,P1 05:00
 20262027,2026-12-11,2026020512,regular,NYI @ CAR,2-3,Andrei Svechnikov,CAR,R,P1 01:31
