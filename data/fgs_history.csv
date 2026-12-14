@@ -1,4 +1,6 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-13,2026020527,BOS @ CAR,1,Sebastian Aho,CAR,7.24,1281,NA,C,Jordan Staal,1-4,L,NA
+2026-12-13,2026020528,CBJ @ NYR,2,Mika Zibanejad,NYR,6.66,1402,NA,C,Luca Del Bel Belluz,1-2,L,NA
 2026-12-12,2026020516,PIT @ TBL,1,Jake Guentzel,TBL,9.43,960,NA,A,Sidney Crosby,2-1,L,NA
 2026-12-12,2026020523,STL @ DAL,2,Jason Robertson,DAL,9.32,973,NA,A,Justin Hryckowian,4-8,L,NA
 2026-12-12,2026020520,EDM @ OTT,3,Leon Draisaitl,EDM,8.47,1080,NA,B,Ryan Nugent-Hopkins,1-0,L,NA
