@@ -1,6 +1,8 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
 20262027,2026-12-13,2026020527,regular,BOS @ CAR,1-4,Jordan Staal,CAR,C,P1 01:45
 20262027,2026-12-13,2026020528,regular,CBJ @ NYR,1-2,Luca Del Bel Belluz,CBJ,C,P1 04:36
+20262027,2026-12-13,2026020529,regular,ANA @ TOR,4-3,Auston Matthews,TOR,C,P1 19:11
+20262027,2026-12-13,2026020530,regular,TBL @ STL,7-2,Jake Guentzel,TBL,C,P1 00:58
 20262027,2026-12-12,2026020514,regular,NJD @ BOS,5-3,Marc McLaughlin,NJD,C,P1 02:56
 20262027,2026-12-12,2026020515,regular,MTL @ CBJ,5-2,Cole Caufield,MTL,R,P1 05:37
 20262027,2026-12-12,2026020516,regular,PIT @ TBL,2-1,Sidney Crosby,PIT,C,P2 14:23

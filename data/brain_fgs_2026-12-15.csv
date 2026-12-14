@@ -1,9 +1,9 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020542,Jimmy Snuggerud (STL) 6.78%,Mark Scheifele (WPG) 6.07%,2026-12-15,07:00 PM,WPG @ STL,Kyle Connor,WPG,L,8478398,9.01,1010,NA,NA,NA,NA,50.6,17.8,0.524,22.1,NA,A
+1,2026020542,Jimmy Snuggerud (STL) 6.61%,Mark Scheifele (WPG) 6.13%,2026-12-15,07:00 PM,WPG @ STL,Kyle Connor,WPG,L,8478398,9.09,1000,NA,NA,NA,NA,51.1,17.8,0.524,22.1,NA,A
 2,2026020538,Lucas Raymond (DET) 6.58%,Viktor Arvidsson (DET) 5.85%,2026-12-15,06:30 PM,LAK @ DET,Alex DeBrincat,DET,R,8479337,8.79,1038,NA,NA,NA,NA,55.5,15.9,0.404,19.4,NA,A
 3,2026020537,Jack Quinn (BUF) 6.41%,Zach Benson (BUF) 5.21%,2026-12-15,06:00 PM,CGY @ BUF,Tage Thompson,BUF,C,8479420,8.75,1043,NA,NA,NA,NA,55.3,15.8,0.478,20.5,NA,A
-4,2026020544,Joel Eriksson Ek (MIN) 7.08%,Auston Matthews (TOR) 5.83%,2026-12-15,07:00 PM,TOR @ MIN,Matt Boldy,MIN,L,8481557,8.51,1076,NA,NA,NA,NA,58.8,14.5,0.478,20.3,NA,A
-5,2026020540,Brayden Point (TBL) 5.83%,Sidney Crosby (PIT) 5.32%,2026-12-15,06:00 PM,TBL @ PIT,Jake Guentzel,TBL,C,8477404,8.34,1098,NA,NA,NA,NA,52.2,16,0.428,21.2,NA,B
+4,2026020544,Joel Eriksson Ek (MIN) 7.1%,Auston Matthews (TOR) 5.9%,2026-12-15,07:00 PM,TOR @ MIN,Matt Boldy,MIN,L,8481557,8.53,1073,NA,NA,NA,NA,58.9,14.5,0.478,20.3,NA,A
+5,2026020540,Brayden Point (TBL) 6.14%,Sidney Crosby (PIT) 5.26%,2026-12-15,06:00 PM,TBL @ PIT,Jake Guentzel,TBL,C,8477404,8.26,1110,NA,NA,NA,NA,52.8,15.7,0.434,20.7,NA,B
 6,2026020539,Timo Meier (NJD) 7.52%,Nico Hischier (NJD) 6.89%,2026-12-15,06:00 PM,NYR @ NJD,Jack Hughes,NJD,C,8481559,8.18,1123,NA,NA,NA,NA,60.6,13.5,0.42,20,NA,B
 7,2026020546,Wyatt Johnston (DAL) 7.39%,Mikko Rantanen (DAL) 6%,2026-12-15,08:30 PM,WSH @ DAL,Jason Robertson,DAL,L,8480027,8.14,1129,NA,NA,NA,NA,51.8,15.7,0.512,19,NA,B
 8,2026020543,Steven Stamkos (NSH) 7.37%,Jonathan Marchessault (NSH) 5.36%,2026-12-15,07:00 PM,SEA @ NSH,Filip Forsberg,NSH,L,8476887,7.75,1191,NA,NA,NA,NA,56.7,13.7,0.404,20,NA,B
