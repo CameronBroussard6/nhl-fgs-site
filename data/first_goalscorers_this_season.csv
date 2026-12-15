@@ -1,4 +1,9 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
+20262027,2026-12-14,2026020531,regular,BUF @ OTT,4-3,Claude Giroux,OTT,R,P1 06:31
+20262027,2026-12-14,2026020532,regular,FLA @ PHI,3-4,Matvei Michkov,PHI,R,P1 15:24
+20262027,2026-12-14,2026020533,regular,EDM @ MTL,1-4,Noah Dobson,MTL,D,P1 10:42
+20262027,2026-12-14,2026020534,regular,UTA @ COL,3-2,Dmitri Simashev,UTA,D,P1 06:27
+20262027,2026-12-14,2026020535,regular,VAN @ SJS,2-5,Luca Cagnoni,SJS,D,P1 01:50
 20262027,2026-12-13,2026020527,regular,BOS @ CAR,1-4,Jordan Staal,CAR,C,P1 01:45
 20262027,2026-12-13,2026020528,regular,CBJ @ NYR,1-2,Luca Del Bel Belluz,CBJ,C,P1 04:36
 20262027,2026-12-13,2026020529,regular,ANA @ TOR,4-3,Auston Matthews,TOR,C,P1 19:11

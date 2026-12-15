@@ -1,4 +1,9 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-14,2026020533,EDM @ MTL,1,Leon Draisaitl,EDM,8.82,1034,NA,A,Noah Dobson,1-4,L,NA
+2026-12-14,2026020535,VAN @ SJS,2,Macklin Celebrini,SJS,8.72,1046,NA,A,Luca Cagnoni,2-5,L,NA
+2026-12-14,2026020531,BUF @ OTT,3,Tage Thompson,BUF,7.22,1286,NA,C,Claude Giroux,4-3,L,NA
+2026-12-14,2026020534,UTA @ COL,4,Martin Necas,COL,6.31,1484,NA,C,Dmitri Simashev,3-2,L,NA
+2026-12-14,2026020532,FLA @ PHI,5,Brady Tkachuk,FLA,6.14,1529,NA,C,Matvei Michkov,3-4,L,NA
 2026-12-13,2026020530,TBL @ STL,1,Jake Guentzel,TBL,8.93,1020,NA,A,Jake Guentzel,7-2,W,NA
 2026-12-13,2026020529,ANA @ TOR,2,Cutter Gauthier,ANA,8.35,1098,NA,B,Auston Matthews,4-3,L,NA
 2026-12-13,2026020527,BOS @ CAR,3,Sebastian Aho,CAR,7.24,1281,NA,C,Jordan Staal,1-4,L,NA

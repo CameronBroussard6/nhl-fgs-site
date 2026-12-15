@@ -1,12 +1,12 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020542,Jimmy Snuggerud (STL) 6.61%,Mark Scheifele (WPG) 6.13%,2026-12-15,07:00 PM,WPG @ STL,Kyle Connor,WPG,L,8478398,9.09,1000,NA,NA,NA,NA,51.1,17.8,0.524,22.1,NA,A
-2,2026020538,Lucas Raymond (DET) 6.58%,Viktor Arvidsson (DET) 5.85%,2026-12-15,06:30 PM,LAK @ DET,Alex DeBrincat,DET,R,8479337,8.79,1038,NA,NA,NA,NA,55.5,15.9,0.404,19.4,NA,A
-3,2026020537,Jack Quinn (BUF) 6.41%,Zach Benson (BUF) 5.21%,2026-12-15,06:00 PM,CGY @ BUF,Tage Thompson,BUF,C,8479420,8.75,1043,NA,NA,NA,NA,55.3,15.8,0.478,20.5,NA,A
-4,2026020544,Joel Eriksson Ek (MIN) 7.1%,Auston Matthews (TOR) 5.9%,2026-12-15,07:00 PM,TOR @ MIN,Matt Boldy,MIN,L,8481557,8.53,1073,NA,NA,NA,NA,58.9,14.5,0.478,20.3,NA,A
-5,2026020540,Brayden Point (TBL) 6.14%,Sidney Crosby (PIT) 5.26%,2026-12-15,06:00 PM,TBL @ PIT,Jake Guentzel,TBL,C,8477404,8.26,1110,NA,NA,NA,NA,52.8,15.7,0.434,20.7,NA,B
-6,2026020539,Timo Meier (NJD) 7.52%,Nico Hischier (NJD) 6.89%,2026-12-15,06:00 PM,NYR @ NJD,Jack Hughes,NJD,C,8481559,8.18,1123,NA,NA,NA,NA,60.6,13.5,0.42,20,NA,B
-7,2026020546,Wyatt Johnston (DAL) 7.39%,Mikko Rantanen (DAL) 6%,2026-12-15,08:30 PM,WSH @ DAL,Jason Robertson,DAL,L,8480027,8.14,1129,NA,NA,NA,NA,51.8,15.7,0.512,19,NA,B
-8,2026020543,Steven Stamkos (NSH) 7.37%,Jonathan Marchessault (NSH) 5.36%,2026-12-15,07:00 PM,SEA @ NSH,Filip Forsberg,NSH,L,8476887,7.75,1191,NA,NA,NA,NA,56.7,13.7,0.404,20,NA,B
-9,2026020541,Andrei Svechnikov (CAR) 6.53%,Seth Jarvis (CAR) 5.98%,2026-12-15,06:00 PM,CAR @ CBJ,Sebastian Aho,CAR,C,8478427,6.71,1390,NA,NA,NA,NA,62.7,10.7,0.372,19.6,NA,C
-10,2026020545,Bo Horvat (NYI) 6.13%,Logan Cooley (UTA) 6.07%,2026-12-15,08:00 PM,NYI @ UTA,Dylan Guenther,UTA,R,8482699,6.45,1450,NA,NA,NA,NA,56.7,11.4,0.405,17,NA,C
-11,2026020536,Brady Tkachuk (FLA) 6.15%,Sam Reinhart (FLA) 6.11%,2026-12-15,06:00 PM,FLA @ BOS,Morgan Geekie,BOS,C,8479987,6.18,1517,NA,NA,NA,NA,47.7,13,0.391,16.9,NA,C
+1,2026020542,Jimmy Snuggerud (STL) 6.46%,Mark Scheifele (WPG) 6.05%,2026-12-15,07:00 PM,WPG @ STL,Kyle Connor,WPG,L,8478398,9.17,990,NA,NA,NA,NA,51.1,18,0.524,22.1,NA,A
+2,2026020538,Lucas Raymond (DET) 6.58%,Viktor Arvidsson (DET) 5.89%,2026-12-15,06:30 PM,LAK @ DET,Alex DeBrincat,DET,R,8479337,8.87,1027,NA,NA,NA,NA,55.4,16,0.404,19.4,NA,A
+3,2026020544,Joel Eriksson Ek (MIN) 7.2%,Auston Matthews (TOR) 6%,2026-12-15,07:00 PM,TOR @ MIN,Matt Boldy,MIN,L,8481557,8.65,1057,NA,NA,NA,NA,58.7,14.7,0.478,20.3,NA,A
+4,2026020537,Jack Quinn (BUF) 6.53%,Zach Benson (BUF) 5.42%,2026-12-15,06:00 PM,CGY @ BUF,Tage Thompson,BUF,C,8479420,8.56,1068,NA,NA,NA,NA,55.4,15.5,0.474,20.6,NA,A
+5,2026020539,Timo Meier (NJD) 7.59%,Nico Hischier (NJD) 6.83%,2026-12-15,06:00 PM,NYR @ NJD,Jack Hughes,NJD,C,8481559,8.27,1109,NA,NA,NA,NA,60.4,13.7,0.42,20,NA,B
+6,2026020546,Wyatt Johnston (DAL) 7.38%,Mikko Rantanen (DAL) 5.93%,2026-12-15,08:30 PM,WSH @ DAL,Jason Robertson,DAL,L,8480027,8.16,1126,NA,NA,NA,NA,51.7,15.8,0.512,19,NA,B
+7,2026020543,Steven Stamkos (NSH) 7.25%,Jonathan Marchessault (NSH) 5.38%,2026-12-15,07:00 PM,SEA @ NSH,Filip Forsberg,NSH,L,8476887,7.86,1172,NA,NA,NA,NA,56.6,13.9,0.404,20,NA,B
+8,2026020540,Jake Guentzel (TBL) 7.3%,Brayden Point (TBL) 5.49%,2026-12-15,06:00 PM,TBL @ PIT,Nikita Kucherov,TBL,R,8476453,7.6,1216,NA,NA,NA,NA,52.9,14.4,0.445,19,Day-To-Day,B
+9,2026020541,Andrei Svechnikov (CAR) 6.49%,Seth Jarvis (CAR) 6.09%,2026-12-15,06:00 PM,CAR @ CBJ,Sebastian Aho,CAR,C,8478427,6.71,1390,NA,NA,NA,NA,62.6,10.7,0.372,19.6,NA,C
+10,2026020545,Bo Horvat (NYI) 6.23%,Logan Cooley (UTA) 5.82%,2026-12-15,08:00 PM,NYI @ UTA,Dylan Guenther,UTA,R,8482699,6.68,1397,NA,NA,NA,NA,56.8,11.8,0.411,16.8,NA,C
+11,2026020536,Sam Reinhart (FLA) 6.56%,Morgan Geekie (BOS) 6.12%,2026-12-15,06:00 PM,FLA @ BOS,Brady Tkachuk,FLA,L,8480801,6.59,1418,NA,NA,NA,NA,52.5,12.6,0.37,17.2,NA,C
