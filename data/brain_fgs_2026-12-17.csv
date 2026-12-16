@@ -1,8 +1,8 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020557,Leon Draisaitl (EDM) 8.88%,Jason Robertson (DAL) 8.06%,2026-12-17,07:00 PM,DAL @ EDM,Connor McDavid,EDM,C,8478402,9.11,998,NA,NA,NA,NA,48.9,18.7,0.53,23.2,NA,A
+1,2026020557,Leon Draisaitl (EDM) 8.86%,Jason Robertson (DAL) 8.13%,2026-12-17,07:00 PM,DAL @ EDM,Connor McDavid,EDM,C,8478402,9.1,999,NA,NA,NA,NA,48.8,18.7,0.53,23.2,NA,A
 2,2026020552,Brayden Point (TBL) 6.69%,Anthony Cirelli (TBL) 4.97%,2026-12-17,06:00 PM,CGY @ TBL,Jake Guentzel,TBL,C,8477404,8.97,1014,NA,NA,NA,NA,60.5,14.9,0.43,21.1,NA,A
 3,2026020553,Timo Meier (NJD) 6.93%,Nico Hischier (NJD) 6.78%,2026-12-17,06:30 PM,TOR @ NJD,Jack Hughes,NJD,C,8481559,7.93,1160,NA,NA,NA,NA,61.1,13,0.415,19.6,NA,B
-4,2026020555,Alex Tuch (WSH) 6.12%,Lucas Raymond (DET) 5.39%,2026-12-17,06:00 PM,DET @ WSH,Alex DeBrincat,DET,R,8479337,7.05,1319,NA,NA,NA,NA,46.4,15.2,0.4,18.9,NA,C
+4,2026020555,Alex Tuch (WSH) 6.04%,Lucas Raymond (DET) 5.39%,2026-12-17,06:00 PM,DET @ WSH,Alex DeBrincat,DET,R,8479337,7.05,1319,NA,NA,NA,NA,46.4,15.2,0.4,18.9,NA,C
 5,2026020551,Jimmy Snuggerud (STL) 5.95%,Dylan Holloway (STL) 5.36%,2026-12-17,06:00 PM,STL @ BOS,Morgan Geekie,BOS,C,8479987,6.82,1366,NA,NA,NA,NA,54.9,12.4,0.387,17,NA,C
 6,2026020558,Andrei Svechnikov (CAR) 5.74%,Seth Jarvis (CAR) 5.64%,2026-12-17,08:00 PM,CAR @ UTA,Sebastian Aho,CAR,C,8478427,6.13,1532,NA,NA,NA,NA,59.1,10.4,0.378,18.6,NA,C
 7,2026020554,Rickard Rakell (PIT) 5.83%,Evgeni Malkin (PIT) 5.75%,2026-12-17,06:00 PM,LAK @ PIT,Sidney Crosby,PIT,C,8471675,5.92,1590,NA,NA,NA,NA,53,11.2,0.332,18.7,NA,C
