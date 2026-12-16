@@ -1,4 +1,14 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-15,2026020542,WPG @ STL,1,Kyle Connor,WPG,9.17,990,NA,A,Alex Iafallo,2-1,L,NA
+2026-12-15,2026020538,LAK @ DET,2,Alex DeBrincat,DET,8.87,1027,NA,A,Viktor Arvidsson,0-3,L,NA
+2026-12-15,2026020544,TOR @ MIN,3,Matt Boldy,MIN,8.65,1057,NA,A,Ryan Hartman,2-3,L,NA
+2026-12-15,2026020537,CGY @ BUF,4,Tage Thompson,BUF,8.56,1068,NA,A,Jason Zucker,3-4,L,NA
+2026-12-15,2026020539,NYR @ NJD,5,Jack Hughes,NJD,8.27,1109,NA,B,Declan Chisholm,3-2,L,NA
+2026-12-15,2026020543,SEA @ NSH,6,Filip Forsberg,NSH,7.86,1172,NA,B,Ryan O'Reilly,8-2,L,NA
+2026-12-15,2026020540,TBL @ PIT,7,Nikita Kucherov,TBL,7.6,1216,NA,B,Samuel Girard,2-6,VOID,NA
+2026-12-15,2026020541,CAR @ CBJ,8,Sebastian Aho,CAR,6.71,1390,NA,C,Jackson Blake,8-2,L,NA
+2026-12-15,2026020545,NYI @ UTA,9,Dylan Guenther,UTA,6.68,1397,NA,C,Brayden Schenn,3-2,L,NA
+2026-12-15,2026020536,FLA @ BOS,10,Brady Tkachuk,FLA,6.59,1418,NA,C,Sam Reinhart,3-4,L,NA
 2026-12-14,2026020533,EDM @ MTL,1,Leon Draisaitl,EDM,8.82,1034,NA,A,Noah Dobson,1-4,L,NA
 2026-12-14,2026020535,VAN @ SJS,2,Macklin Celebrini,SJS,8.72,1046,NA,A,Luca Cagnoni,2-5,L,NA
 2026-12-14,2026020531,BUF @ OTT,3,Tage Thompson,BUF,7.22,1286,NA,C,Claude Giroux,4-3,L,NA

@@ -1,5 +1,5 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
 1,2026020549,Beckett Sennecke (ANA) 6.54%,Leo Carlsson (ANA) 5.89%,2026-12-16,08:00 PM,VAN @ ANA,Cutter Gauthier,ANA,L,8483445,9.61,940,NA,NA,NA,NA,60.5,15.9,0.577,18,NA,A+
 2,2026020550,Macklin Celebrini (SJS) 6.46%,Mark Stone (VGK) 5.91%,2026-12-16,09:00 PM,SJS @ VGK,Jack Eichel,VGK,C,8478403,7.32,1266,NA,NA,NA,NA,58.6,12.5,0.313,21.7,NA,C
-3,2026020548,Brock Nelson (COL) 6.4%,Artturi Lehkonen (COL) 6.26%,2026-12-16,08:00 PM,NYI @ COL,Martin Necas,COL,C,8480039,6.6,1415,NA,NA,NA,NA,59.6,11.1,0.392,20.2,NA,C
-4,2026020547,Owen Tippett (PHI) 5.58%,J.T. Miller (NYR) 5.24%,2026-12-16,06:30 PM,NYR @ PHI,Mika Zibanejad,NYR,C,8476459,6.16,1524,NA,NA,NA,NA,46.9,13.2,0.35,19.8,NA,C
+3,2026020548,Brock Nelson (COL) 6.4%,Artturi Lehkonen (COL) 6.26%,2026-12-16,08:00 PM,NYI @ COL,Martin Necas,COL,C,8480039,6.6,1414,NA,NA,NA,NA,59.6,11.1,0.392,20.2,NA,C
+4,2026020547,Owen Tippett (PHI) 5.53%,J.T. Miller (NYR) 5.22%,2026-12-16,06:30 PM,NYR @ PHI,Mika Zibanejad,NYR,C,8476459,6.32,1482,NA,NA,NA,NA,47.3,13.4,0.357,20,NA,C
