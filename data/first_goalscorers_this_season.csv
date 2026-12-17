@@ -1,4 +1,8 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
+20262027,2026-12-16,2026020547,regular,NYR @ PHI,2-4,Matvei Michkov,PHI,R,P1 02:22
+20262027,2026-12-16,2026020548,regular,NYI @ COL,3-5,Matias Maccelli,NYI,L,P1 10:29
+20262027,2026-12-16,2026020549,regular,VAN @ ANA,2-4,Nikita Nesterenko,ANA,C,P1 05:43
+20262027,2026-12-16,2026020550,regular,SJS @ VGK,4-3,Jeremy Lauzon,VGK,D,P1 02:08
 20262027,2026-12-15,2026020536,regular,FLA @ BOS,3-4,Sam Reinhart,FLA,C,P1 02:02
 20262027,2026-12-15,2026020537,regular,CGY @ BUF,3-4,Jason Zucker,BUF,L,P1 07:08
 20262027,2026-12-15,2026020538,regular,LAK @ DET,0-3,Viktor Arvidsson,DET,L,P2 06:41
