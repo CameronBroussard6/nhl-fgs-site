@@ -1,0 +1,10 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020569,Leon Draisaitl (EDM) 8.83%,Dylan Guenther (UTA) 5.8%,2026-12-19,02:30 PM,UTA @ EDM,Connor McDavid,EDM,C,8478402,9.06,1004,NA,NA,NA,NA,50.1,18.1,0.53,23.2,NA,A
+2,2026020574,Kyle Connor (WPG) 8.21%,Wyatt Johnston (DAL) 7.51%,2026-12-19,06:00 PM,DAL @ WPG,Jason Robertson,DAL,L,8480027,8.56,1068,NA,NA,NA,NA,53.9,15.9,0.507,19,NA,A
+3,2026020573,Joel Eriksson Ek (MIN) 6.63%,Dylan Larkin (MTL) 5.69%,2026-12-19,06:00 PM,MTL @ MIN,Matt Boldy,MIN,L,8481557,8.26,1111,NA,NA,NA,NA,55.8,14.8,0.473,21,NA,B
+4,2026020575,Will Smith (SJS) 5.92%,Brock Boeser (VAN) 5.32%,2026-12-19,09:00 PM,SJS @ VAN,Macklin Celebrini,SJS,C,8484801,8.05,1142,NA,NA,NA,NA,52.5,15.4,0.453,20.3,NA,B
+5,2026020570,Jake Guentzel (TBL) 7.55%,Auston Matthews (TOR) 6.28%,2026-12-19,06:00 PM,TBL @ TOR,Nikita Kucherov,TBL,R,8476453,7.76,1188,NA,NA,NA,NA,56,13.9,0.445,19,NA,B
+6,2026020568,Brady Tkachuk (FLA) 7.53%,Carter Verhaeghe (FLA) 5.89%,2026-12-19,12:00 PM,CGY @ FLA,Sam Reinhart,FLA,C,8477933,7.57,1221,NA,NA,NA,NA,59,12.8,0.403,21,NA,B
+7,2026020567,Timo Meier (NJD) 6.57%,Nico Hischier (NJD) 6.43%,2026-12-19,11:00 AM,BOS @ NJD,Jack Hughes,NJD,C,8481559,7.52,1230,NA,NA,NA,NA,58.1,13,0.415,19.6,NA,B
+8,2026020571,Jimmy Snuggerud (STL) 5.38%,Ryan Leonard (WSH) 5.32%,2026-12-19,06:00 PM,STL @ WSH,Alex Tuch,WSH,R,8477949,6.95,1338,NA,NA,NA,NA,59.3,11.7,0.41,19.4,NA,C
+9,2026020572,Alex Laferriere (LAK) 5.75%,Adrian Kempe (LAK) 5.62%,2026-12-19,06:00 PM,LAK @ CBJ,Artemi Panarin,LAK,L,8478550,6.03,1559,NA,NA,NA,NA,49.6,12.2,0.375,20,NA,C
