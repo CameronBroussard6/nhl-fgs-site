@@ -1,4 +1,12 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
+20262027,2026-12-17,2026020551,regular,STL @ BOS,5-3,Jake Neighbours,STL,L,P1 02:56
+20262027,2026-12-17,2026020552,regular,CGY @ TBL,3-4,Jake Guentzel,TBL,C,P1 17:52
+20262027,2026-12-17,2026020553,regular,TOR @ NJD,1-2,Nico Hischier,NJD,C,P1 03:22
+20262027,2026-12-17,2026020554,regular,LAK @ PIT,3-2,Atley Calvert,PIT,C,P1 05:04
+20262027,2026-12-17,2026020555,regular,DET @ WSH,4-1,Alex DeBrincat,DET,R,P1 01:18
+20262027,2026-12-17,2026020556,regular,SEA @ CBJ,3-4,Luca Del Bel Belluz,CBJ,C,P1 05:29
+20262027,2026-12-17,2026020557,regular,DAL @ EDM,1-5,Leon Draisaitl,EDM,C,P1 06:41
+20262027,2026-12-17,2026020558,regular,CAR @ UTA,0-1,Logan Cooley,UTA,C,P2 05:25
 20262027,2026-12-16,2026020547,regular,NYR @ PHI,2-4,Matvei Michkov,PHI,R,P1 02:22
 20262027,2026-12-16,2026020548,regular,NYI @ COL,3-5,Matias Maccelli,NYI,L,P1 10:29
 20262027,2026-12-16,2026020549,regular,VAN @ ANA,2-4,Nikita Nesterenko,ANA,C,P1 05:43

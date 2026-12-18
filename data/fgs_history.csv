@@ -1,4 +1,12 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-17,2026020557,DAL @ EDM,1,Connor McDavid,EDM,8.83,1033,NA,A,Leon Draisaitl,1-5,L,NA
+2026-12-17,2026020552,CGY @ TBL,2,Nikita Kucherov,TBL,8.39,1092,NA,B,Jake Guentzel,3-4,L,NA
+2026-12-17,2026020553,TOR @ NJD,3,Jack Hughes,NJD,7.91,1164,NA,B,Nico Hischier,1-2,L,NA
+2026-12-17,2026020555,DET @ WSH,4,Alex DeBrincat,DET,7.05,1319,NA,C,Alex DeBrincat,4-1,W,NA
+2026-12-17,2026020551,STL @ BOS,5,Morgan Geekie,BOS,6.82,1366,NA,C,Jake Neighbours,5-3,L,NA
+2026-12-17,2026020558,CAR @ UTA,6,Sebastian Aho,CAR,6.13,1532,NA,C,Logan Cooley,0-1,L,NA
+2026-12-17,2026020554,LAK @ PIT,7,Sidney Crosby,PIT,5.84,1611,NA,C,Atley Calvert,3-2,L,NA
+2026-12-17,2026020556,SEA @ CBJ,8,Adam Fantilli,CBJ,5.73,1644,NA,C,Luca Del Bel Belluz,3-4,L,NA
 2026-12-16,2026020549,VAN @ ANA,1,Cutter Gauthier,ANA,9.61,940,NA,A+,Nikita Nesterenko,2-4,L,NA
 2026-12-16,2026020550,SJS @ VGK,2,Jack Eichel,VGK,7.32,1266,NA,C,Jeremy Lauzon,4-3,L,NA
 2026-12-16,2026020548,NYI @ COL,3,Martin Necas,COL,6.49,1440,NA,C,Matias Maccelli,3-5,L,NA
