@@ -1,5 +1,12 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
-2026-12-18,2026020560,CHI @ OTT,1,Tim Stützle,OTT,7.9,1165,NA,B,Tyler Bertuzzi,5-1,L,NA
+2026-12-18,2026020564,ANA @ MIN,1,Matt Boldy,MIN,7.96,1157,NA,B,Leo Carlsson,2-3,L,NA
+2026-12-18,2026020562,DET @ PHI,2,Alex DeBrincat,DET,7.93,1161,NA,B,J.T. Compher,2-5,L,NA
+2026-12-18,2026020560,CHI @ OTT,3,Tim Stützle,OTT,7.9,1165,NA,B,Tyler Bertuzzi,5-1,L,NA
+2026-12-18,2026020559,MTL @ BUF,4,Tage Thompson,BUF,7.79,1183,NA,B,Nick Suzuki,3-4,L,NA
+2026-12-18,2026020566,NYI @ VGK,5,Jack Eichel,VGK,7.65,1207,NA,B,Emil Heineman,3-2,L,NA
+2026-12-18,2026020563,SEA @ PIT,6,Sidney Crosby,PIT,7,1328,NA,C,Hendrix Lapierre,4-5,L,NA
+2026-12-18,2026020561,NSH @ NYR,7,Mika Zibanejad,NYR,6.86,1358,NA,C,Adam Wilsby,5-1,L,NA
+2026-12-18,2026020565,CAR @ COL,8,Sebastian Aho,CAR,5.78,1629,NA,C,Devon Toews,4-3,L,NA
 2026-12-17,2026020557,DAL @ EDM,1,Connor McDavid,EDM,8.83,1033,NA,A,Leon Draisaitl,1-5,L,NA
 2026-12-17,2026020552,CGY @ TBL,2,Nikita Kucherov,TBL,8.39,1092,NA,B,Jake Guentzel,3-4,L,NA
 2026-12-17,2026020553,TOR @ NJD,3,Jack Hughes,NJD,7.91,1164,NA,B,Nico Hischier,1-2,L,NA
