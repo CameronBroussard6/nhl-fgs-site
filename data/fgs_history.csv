@@ -1,7 +1,13 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
-2026-12-19,2026020569,UTA @ EDM,1,Leon Draisaitl,EDM,9,1011,NA,A,Mathieu Joseph,2-3,L,NA
-2026-12-19,2026020568,CGY @ FLA,2,Sam Reinhart,FLA,7.61,1214,NA,B,Matthew Tkachuk,1-4,L,NA
-2026-12-19,2026020567,BOS @ NJD,3,Jack Hughes,NJD,7.37,1256,NA,C,JJ Peterka,2-5,L,NA
+2026-12-19,2026020574,DAL @ WPG,1,Jason Robertson,DAL,9.02,1009,NA,A,Wyatt Johnston,2-4,L,NA
+2026-12-19,2026020569,UTA @ EDM,2,Leon Draisaitl,EDM,9,1011,NA,A,Mathieu Joseph,2-3,L,NA
+2026-12-19,2026020573,MTL @ MIN,3,Matt Boldy,MIN,8.45,1084,NA,B,Cole Caufield,4-3,L,NA
+2026-12-19,2026020575,SJS @ VAN,4,Macklin Celebrini,SJS,8.05,1142,NA,B,Ivar Stenberg,2-1,L,NA
+2026-12-19,2026020570,TBL @ TOR,5,Nikita Kucherov,TBL,7.82,1178,NA,B,Victor Hedman,5-1,L,NA
+2026-12-19,2026020568,CGY @ FLA,6,Sam Reinhart,FLA,7.61,1214,NA,B,Matthew Tkachuk,1-4,L,NA
+2026-12-19,2026020567,BOS @ NJD,7,Jack Hughes,NJD,7.37,1256,NA,C,JJ Peterka,2-5,L,NA
+2026-12-19,2026020571,STL @ WSH,8,Alex Tuch,WSH,6.8,1371,NA,C,Connor McMichael,5-2,L,NA
+2026-12-19,2026020572,LAK @ CBJ,9,Artemi Panarin,LAK,6.15,1527,NA,C,Alex Laferriere,5-6,L,NA
 2026-12-18,2026020564,ANA @ MIN,1,Matt Boldy,MIN,7.96,1157,NA,B,Leo Carlsson,2-3,L,NA
 2026-12-18,2026020562,DET @ PHI,2,Alex DeBrincat,DET,7.93,1161,NA,B,J.T. Compher,2-5,L,NA
 2026-12-18,2026020560,CHI @ OTT,3,Tim Stützle,OTT,7.9,1165,NA,B,Tyler Bertuzzi,5-1,L,NA

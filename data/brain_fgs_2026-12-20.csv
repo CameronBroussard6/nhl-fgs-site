@@ -1,10 +1,10 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020580,Kyle Connor (WPG) 8.27%,Wyatt Johnston (DAL) 7.66%,2026-12-20,04:00 PM,DAL @ WPG,Jason Robertson,DAL,L,8480027,9.02,1009,NA,NA,NA,NA,53.6,16.9,0.512,18.8,NA,A
+1,2026020580,Kyle Connor (WPG) 8.08%,Wyatt Johnston (DAL) 7.99%,2026-12-20,04:00 PM,DAL @ WPG,Jason Robertson,DAL,L,8480027,9.16,991,NA,NA,NA,NA,53.6,17.1,0.506,19.3,NA,A
 2,2026020583,Leon Draisaitl (EDM) 8.79%,Cutter Gauthier (ANA) 8.26%,2026-12-20,06:00 PM,ANA @ EDM,Connor McDavid,EDM,C,8478402,8.79,1038,NA,NA,NA,NA,50.5,17.4,0.549,23.5,NA,A
-3,2026020579,Jack Quinn (BUF) 6.15%,Artemi Panarin (LAK) 5.92%,2026-12-20,05:00 PM,LAK @ BUF,Tage Thompson,BUF,C,8479420,8.24,1113,NA,NA,NA,NA,51.8,15.9,0.484,21.7,NA,B
+3,2026020579,Jack Quinn (BUF) 6.38%,Artemi Panarin (LAK) 5.9%,2026-12-20,05:00 PM,LAK @ BUF,Tage Thompson,BUF,C,8479420,8.56,1068,NA,NA,NA,NA,51.6,16.6,0.484,21.7,NA,A
 4,2026020582,Mika Zibanejad (NYR) 6.67%,Alexis Lafrenière (NYR) 5.72%,2026-12-20,06:00 PM,NYR @ NYI,Bo Horvat,NYI,C,8477500,7.62,1212,NA,NA,NA,NA,51.7,14.8,0.383,20.8,Day-To-Day,B
 5,2026020581,Nico Hischier (NJD) 6.82%,Timo Meier (NJD) 6.39%,2026-12-20,06:00 PM,NSH @ NJD,Jack Hughes,NJD,C,8481559,7.57,1221,NA,NA,NA,NA,58.5,13,0.417,19.6,NA,B
-6,2026020578,Nikita Kucherov (TBL) 6.99%,Jake Guentzel (TBL) 6.93%,2026-12-20,04:00 PM,TBL @ DET,Alex DeBrincat,DET,R,8479337,7.53,1227,NA,NA,NA,NA,49.9,15.1,0.402,18.6,NA,B
+6,2026020578,Nikita Kucherov (TBL) 7.09%,Jake Guentzel (TBL) 6.89%,2026-12-20,04:00 PM,TBL @ DET,Alex DeBrincat,DET,R,8479337,7.56,1223,NA,NA,NA,NA,50.1,15.1,0.402,18.6,NA,B
 7,2026020577,Shane Pinto (OTT) 6.46%,Dylan Cozens (OTT) 5.96%,2026-12-20,07:00 AM,OTT @ CHI,Tim Stützle,OTT,C,8482116,7.08,1312,NA,NA,NA,NA,56.9,12.5,0.417,19.7,NA,C
 8,2026020576,Morgan Geekie (BOS) 6.03%,JJ Peterka (BOS) 4.98%,2026-12-20,12:00 PM,PHI @ BOS,David Pastrnak,BOS,R,8477956,7.06,1316,NA,NA,NA,NA,52,13.6,0.355,17.9,NA,C
 9,2026020584,Artturi Lehkonen (COL) 6.99%,Martin Necas (COL) 6.91%,2026-12-20,07:00 PM,SEA @ COL,Brock Nelson,COL,C,8475754,6.99,1330,NA,NA,NA,NA,61.8,11.3,0.349,20.2,NA,C
