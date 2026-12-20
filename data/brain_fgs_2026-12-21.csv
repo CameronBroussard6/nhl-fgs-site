@@ -1,0 +1,6 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020588,Nick Schmaltz (UTA) 6.88%,Clayton Keller (UTA) 5.88%,2026-12-21,08:00 PM,UTA @ VAN,Dylan Guenther,UTA,R,8482699,7.24,1280,NA,NA,NA,NA,58.4,12.4,0.398,17.1,NA,C
+2,2026020586,Brady Tkachuk (FLA) 7%,Carter Verhaeghe (FLA) 5.6%,2026-12-21,06:00 PM,STL @ FLA,Sam Reinhart,FLA,C,8477933,7.19,1291,NA,NA,NA,NA,58.6,12.3,0.41,20.8,NA,C
+3,2026020585,Alex Tuch (WSH) 6.41%,Ryan Leonard (WSH) 4.88%,2026-12-21,01:00 PM,WSH @ TOR,Auston Matthews,TOR,C,8479318,6.43,1456,NA,NA,NA,NA,44.3,14.5,0.408,20.8,NA,C
+4,2026020589,Jack Eichel (VGK) 5.55%,Andrei Svechnikov (CAR) 5.45%,2026-12-21,09:00 PM,CAR @ VGK,Sebastian Aho,CAR,C,8478427,6.16,1522,NA,NA,NA,NA,56.5,10.9,0.38,19,NA,C
+5,2026020587,Tyson Foerster (PHI) 5.12%,Adam Fantilli (CBJ) 5%,2026-12-21,06:00 PM,CBJ @ PHI,Owen Tippett,PHI,R,8480015,5.21,1818,NA,NA,NA,NA,53.6,9.7,0.284,16,NA,C
