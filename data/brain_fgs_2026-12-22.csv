@@ -1,0 +1,12 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020597,Wyatt Johnston (DAL) 9.69%,Roope Hintz (DAL) 5.64%,2026-12-22,07:00 PM,CGY @ DAL,Jason Robertson,DAL,L,8480027,10.61,843,NA,NA,NA,NA,60.5,17.6,0.501,19.4,NA,A+
+2,2026020590,Jake Guentzel (TBL) 8.12%,Brayden Point (TBL) 5.9%,2026-12-22,06:00 PM,STL @ TBL,Nikita Kucherov,TBL,R,8476453,8.85,1030,NA,NA,NA,NA,59.5,14.9,0.463,19.9,NA,A
+3,2026020595,Lucas Raymond (DET) 6.53%,Viktor Arvidsson (DET) 6.17%,2026-12-22,06:00 PM,TOR @ DET,Alex DeBrincat,DET,R,8479337,8.83,1032,NA,NA,NA,NA,58.5,15.1,0.408,17.6,NA,A
+4,2026020600,Jack Eichel (VGK) 6.45%,Beckett Sennecke (ANA) 5.66%,2026-12-22,08:30 PM,VGK @ ANA,Cutter Gauthier,ANA,L,8483445,8.25,1112,NA,NA,NA,NA,49.5,16.7,0.576,19.1,NA,B
+5,2026020598,Matt Boldy (MIN) 7.9%,Joel Eriksson Ek (MIN) 5.98%,2026-12-22,07:00 PM,LAK @ MIN,Kirill Kaprizov,MIN,L,8478864,8.21,1118,NA,NA,NA,NA,57.5,14.3,0.542,21.4,NA,B
+6,2026020593,Sidney Crosby (PIT) 6.77%,Jack Quinn (BUF) 6.05%,2026-12-22,06:00 PM,BUF @ PIT,Tage Thompson,BUF,C,8479420,8.11,1133,NA,NA,NA,NA,48.9,16.6,0.484,21.7,NA,B
+7,2026020596,Filip Forsberg (NSH) 7.54%,Steven Stamkos (NSH) 6.78%,2026-12-22,07:00 PM,WPG @ NSH,Kyle Connor,WPG,L,8478398,7.91,1165,NA,NA,NA,NA,46.4,17.1,0.519,21.2,NA,B
+8,2026020599,Will Smith (SJS) 5.6%,Jared McCann (SEA) 5.34%,2026-12-22,08:40 PM,SJS @ SEA,Macklin Celebrini,SJS,C,8484801,7.48,1238,NA,NA,NA,NA,50.5,14.8,0.448,20.2,NA,C
+9,2026020592,Nico Hischier (NJD) 6.6%,Timo Meier (NJD) 6.18%,2026-12-22,06:00 PM,NJD @ NYR,Jack Hughes,NJD,C,8481559,7.32,1266,NA,NA,NA,NA,56.5,13,0.417,19.6,NA,C
+10,2026020591,Morgan Geekie (BOS) 5.56%,Mathew Barzal (NYI) 5.5%,2026-12-22,06:00 PM,BOS @ NYI,David Pastrnak,BOS,R,8477956,7.06,1316,NA,NA,NA,NA,49.4,14.3,0.351,19.9,NA,C
+11,2026020594,Cole Caufield (MTL) 6.19%,Nick Suzuki (MTL) 5.64%,2026-12-22,06:00 PM,MTL @ CBJ,Dylan Larkin,MTL,C,8477946,6.53,1432,NA,NA,NA,NA,50.5,12.9,0.371,17.6,NA,C

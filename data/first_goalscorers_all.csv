@@ -1,4 +1,8 @@
 season,game_date,game_id,game_type,game,final_score,first_goalscorer,team,position,first_goal_time
+20262027,2026-12-20,2026020576,regular,PHI @ BOS,4-1,Noah Cates,PHI,L,P1 07:57
+20262027,2026-12-20,2026020577,regular,OTT @ CHI,5-2,Jordan Spence,OTT,D,P1 05:18
+20262027,2026-12-20,2026020578,regular,TBL @ DET,1-4,Nikita Kucherov,TBL,R,P2 09:41
+20262027,2026-12-20,2026020580,regular,DAL @ WPG,5-3,Jamie Benn,DAL,L,P1 09:54
 20262027,2026-12-19,2026020567,regular,BOS @ NJD,2-5,JJ Peterka,BOS,R,P1 04:24
 20262027,2026-12-19,2026020568,regular,CGY @ FLA,1-4,Matthew Tkachuk,FLA,L,P1 04:18
 20262027,2026-12-19,2026020569,regular,UTA @ EDM,2-3,Mathieu Joseph,EDM,R,P1 08:25
