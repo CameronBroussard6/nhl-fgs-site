@@ -1,8 +1,13 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
 2026-12-20,2026020580,DAL @ WPG,1,Jason Robertson,DAL,9.94,906,NA,A+,Jamie Benn,5-3,L,NA
-2026-12-20,2026020578,TBL @ DET,2,Alex DeBrincat,DET,7.56,1223,NA,B,Nikita Kucherov,1-4,L,NA
-2026-12-20,2026020577,OTT @ CHI,3,Tim Stützle,OTT,7.08,1312,NA,C,Jordan Spence,5-2,L,NA
-2026-12-20,2026020576,PHI @ BOS,4,David Pastrnak,BOS,7.06,1316,NA,C,Noah Cates,4-1,L,NA
+2026-12-20,2026020583,ANA @ EDM,2,Connor McDavid,EDM,8.79,1038,NA,A,Leon Draisaitl,2-3,L,NA
+2026-12-20,2026020579,LAK @ BUF,3,Tage Thompson,BUF,8.56,1068,NA,A,Josh Doan,2-5,L,NA
+2026-12-20,2026020584,SEA @ COL,4,Nathan MacKinnon,COL,8.48,1079,NA,B,Nathan MacKinnon,4-5,W,NA
+2026-12-20,2026020582,NYR @ NYI,5,Bo Horvat,NYI,7.62,1212,NA,B,Gabe Perreault,3-4,VOID,NA
+2026-12-20,2026020581,NSH @ NJD,6,Jack Hughes,NJD,7.57,1221,NA,B,Timo Meier,3-2,L,NA
+2026-12-20,2026020578,TBL @ DET,7,Alex DeBrincat,DET,7.56,1223,NA,B,Nikita Kucherov,1-4,L,NA
+2026-12-20,2026020577,OTT @ CHI,8,Tim Stützle,OTT,7.08,1312,NA,C,Jordan Spence,5-2,L,NA
+2026-12-20,2026020576,PHI @ BOS,9,David Pastrnak,BOS,7.06,1316,NA,C,Noah Cates,4-1,L,NA
 2026-12-19,2026020574,DAL @ WPG,1,Jason Robertson,DAL,9.02,1009,NA,A,Wyatt Johnston,2-4,L,NA
 2026-12-19,2026020569,UTA @ EDM,2,Leon Draisaitl,EDM,9,1011,NA,A,Mathieu Joseph,2-3,L,NA
 2026-12-19,2026020573,MTL @ MIN,3,Matt Boldy,MIN,8.45,1084,NA,B,Cole Caufield,4-3,L,NA
