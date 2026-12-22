@@ -1,5 +1,7 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
-2026-12-21,2026020585,WSH @ TOR,1,Auston Matthews,TOR,6.41,1459,NA,C,Ryan Leonard,3-0,L,NA
+2026-12-21,2026020586,STL @ FLA,1,Sam Reinhart,FLA,7.16,1297,NA,C,Pavel Buchnevich,7-5,L,NA
+2026-12-21,2026020585,WSH @ TOR,2,Auston Matthews,TOR,6.41,1459,NA,C,Ryan Leonard,3-0,L,NA
+2026-12-21,2026020587,CBJ @ PHI,3,Tyson Foerster,PHI,5.34,1773,NA,C,Christian Dvorak,4-3,L,NA
 2026-12-20,2026020580,DAL @ WPG,1,Jason Robertson,DAL,9.94,906,NA,A+,Jamie Benn,5-3,L,NA
 2026-12-20,2026020583,ANA @ EDM,2,Connor McDavid,EDM,8.79,1038,NA,A,Leon Draisaitl,2-3,L,NA
 2026-12-20,2026020579,LAK @ BUF,3,Tage Thompson,BUF,8.56,1068,NA,A,Josh Doan,2-5,L,NA

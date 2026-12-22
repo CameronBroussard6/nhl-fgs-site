@@ -1,5 +1,5 @@
 tier,n,wins,hit_rate,expected_hits,avg_model_pct,n_priced,units,roi
-C,62,5,0.0806,4.1,6.69,0,0,NA
+C,64,5,0.0781,4.3,6.68,0,0,NA
 B,42,2,0.0476,3.4,8,0,0,NA
 A+,8,0,0,0.8,9.85,0,0,NA
 A,23,1,0.0435,2.1,8.92,0,0,NA
