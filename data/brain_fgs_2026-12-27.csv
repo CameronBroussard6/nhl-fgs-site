@@ -1,0 +1,8 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020613,Leon Draisaitl (EDM) 9.01%,Matthew Knies (CBJ) 5.2%,2026-12-27,05:00 PM,EDM @ CBJ,Connor McDavid,EDM,C,8478402,9.07,1003,NA,NA,NA,NA,51,17.8,0.553,23.7,NA,A
+2,2026020618,Nathan MacKinnon (COL) 7.15%,Beckett Sennecke (ANA) 5.85%,2026-12-27,07:00 PM,COL @ ANA,Cutter Gauthier,ANA,L,8483445,8.74,1045,NA,NA,NA,NA,49.5,17.7,0.584,20.2,NA,A
+3,2026020615,Jason Robertson (DAL) 8.37%,Dylan Larkin (MTL) 6.03%,2026-12-27,06:00 PM,DAL @ MTL,Wyatt Johnston,DAL,C,8482740,8.64,1058,NA,NA,NA,NA,52.5,16.5,0.49,19.6,NA,A
+4,2026020616,Nico Hischier (NJD) 6.82%,Timo Meier (NJD) 6.64%,2026-12-27,06:00 PM,BOS @ NJD,Jack Hughes,NJD,C,8481559,7.86,1172,NA,NA,NA,NA,59,13.3,0.418,21,NA,B
+5,2026020614,Jimmy Snuggerud (STL) 6.15%,Dylan Holloway (STL) 5.67%,2026-12-27,04:00 PM,NYR @ STL,Mika Zibanejad,NYR,C,8476459,6.33,1479,NA,NA,NA,NA,49.9,12.7,0.363,21.1,NA,C
+6,2026020617,Shane Pinto (OTT) 5.48%,Drake Batherson (OTT) 5.46%,2026-12-27,06:00 PM,OTT @ NYI,Tim Stützle,OTT,C,8482116,6.31,1485,NA,NA,NA,NA,51,12.4,0.423,19.8,NA,C
+7,2026020612,Tyson Foerster (PHI) 5.27%,Frank Nazar (CHI) 5.18%,2026-12-27,02:00 PM,PHI @ CHI,Tyler Bertuzzi,CHI,L,8477479,5.38,1759,NA,NA,NA,NA,45.5,11.8,0.32,16.8,NA,C

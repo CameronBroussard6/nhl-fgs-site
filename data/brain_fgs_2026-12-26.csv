@@ -1,5 +1,5 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020608,Matt Boldy (MIN) 8.11%,Kyle Connor (WPG) 7.02%,2026-12-26,06:00 PM,WPG @ MIN,Kirill Kaprizov,MIN,L,8478864,8.37,1095,NA,NA,NA,NA,59.6,14.1,0.537,21.3,NA,B
+1,2026020608,Matt Boldy (MIN) 8.11%,Kyle Connor (WPG) 7.31%,2026-12-26,06:00 PM,WPG @ MIN,Kirill Kaprizov,MIN,L,8478864,8.37,1095,NA,NA,NA,NA,59.6,14.1,0.537,21.3,NA,B
 2,2026020601,Jake Guentzel (TBL) 7.2%,Sam Reinhart (FLA) 6.3%,2026-12-26,05:00 PM,TBL @ FLA,Nikita Kucherov,TBL,R,8476453,7.68,1202,NA,NA,NA,NA,48.9,15.7,0.458,20.7,NA,B
 3,2026020607,Filip Forsberg (NSH) 6.61%,Steven Stamkos (NSH) 6.16%,2026-12-26,06:00 PM,DET @ NSH,Alex DeBrincat,DET,R,8479337,7.57,1222,NA,NA,NA,NA,51.8,14.6,0.414,16.8,NA,B
 4,2026020603,Jack Hughes (NJD) 7.28%,Nico Hischier (NJD) 6.32%,2026-12-26,06:00 PM,NJD @ BUF,Tage Thompson,BUF,C,8479420,7.36,1258,NA,NA,NA,NA,45.3,16.3,0.475,20.7,NA,C
