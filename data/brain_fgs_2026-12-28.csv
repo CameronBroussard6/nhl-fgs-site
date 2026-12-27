@@ -1,8 +1,8 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020624,Macklin Celebrini (SJS) 6.97%,Mark Scheifele (WPG) 6.95%,2026-12-28,06:00 PM,SJS @ WPG,Kyle Connor,WPG,L,8478398,10.07,893,NA,NA,NA,NA,53.3,18.9,0.523,21.5,NA,A+
-2,2026020620,Tage Thompson (BUF) 7.86%,Lucas Raymond (DET) 6.21%,2026-12-28,06:00 PM,DET @ BUF,Alex DeBrincat,DET,R,8479337,8.08,1138,NA,NA,NA,NA,51.6,15.7,0.414,16.8,NA,B
-3,2026020622,Leon Draisaitl (EDM) 8.01%,Alex Tuch (WSH) 6.21%,2026-12-28,06:00 PM,EDM @ WSH,Connor McDavid,EDM,C,8478402,8.06,1141,NA,NA,NA,NA,45.4,17.8,0.553,23.7,NA,B
-4,2026020619,Matt Boldy (MIN) 7.33%,Jack Eichel (VGK) 5.67%,2026-12-28,01:00 PM,VGK @ MIN,Kirill Kaprizov,MIN,L,8478864,7.56,1223,NA,NA,NA,NA,53.8,14.1,0.537,21.3,NA,B
-5,2026020625,Alex Laferriere (LAK) 6.73%,Artemi Panarin (LAK) 6.67%,2026-12-28,08:30 PM,LAK @ VAN,Adrian Kempe,LAK,R,8477960,7.28,1273,NA,NA,NA,NA,55.2,13.2,0.384,19.2,NA,C
-6,2026020621,Brady Tkachuk (FLA) 6.58%,Filip Forsberg (NSH) 6.09%,2026-12-28,06:00 PM,NSH @ FLA,Sam Reinhart,FLA,C,8477933,7.01,1327,NA,NA,NA,NA,55.6,12.6,0.417,21.1,NA,C
-7,2026020623,Andrei Svechnikov (CAR) 5.97%,Seth Jarvis (CAR) 5.54%,2026-12-28,06:00 PM,TBL @ CAR,Sebastian Aho,CAR,C,8478427,6.53,1432,NA,NA,NA,NA,60.6,10.8,0.377,19,NA,C
+1,2026020624,Macklin Celebrini (SJS) 7.04%,Mark Scheifele (WPG) 6.48%,2026-12-28,06:00 PM,SJS @ WPG,Kyle Connor,WPG,L,8478398,9.49,954,NA,NA,NA,NA,53.2,17.9,0.518,21.3,NA,A
+2,2026020620,Alex DeBrincat (DET) 7.98%,Lucas Raymond (DET) 6.03%,2026-12-28,06:00 PM,DET @ BUF,Tage Thompson,BUF,C,8479420,8.3,1105,NA,NA,NA,NA,49.4,16.8,0.489,20.1,NA,B
+3,2026020622,Leon Draisaitl (EDM) 8%,Alex Tuch (WSH) 6.7%,2026-12-28,06:00 PM,EDM @ WSH,Connor McDavid,EDM,C,8478402,8.05,1142,NA,NA,NA,NA,45.3,17.8,0.553,23.7,NA,B
+4,2026020619,Kirill Kaprizov (MIN) 7.46%,Jack Eichel (VGK) 5.73%,2026-12-28,01:00 PM,VGK @ MIN,Matt Boldy,MIN,L,8481557,7.46,1240,NA,NA,NA,NA,53.7,13.9,0.474,21.2,NA,C
+5,2026020625,Alex Laferriere (LAK) 6.39%,Artemi Panarin (LAK) 6.05%,2026-12-28,08:30 PM,LAK @ VAN,Adrian Kempe,LAK,R,8477960,7.3,1270,NA,NA,NA,NA,55.3,13.2,0.4,18.9,NA,C
+6,2026020621,Brady Tkachuk (FLA) 6.54%,Filip Forsberg (NSH) 6.14%,2026-12-28,06:00 PM,NSH @ FLA,Sam Reinhart,FLA,C,8477933,7.25,1279,NA,NA,NA,NA,55.8,13,0.424,21.1,NA,C
+7,2026020623,Andrei Svechnikov (CAR) 6.28%,Jackson Blake (CAR) 5.71%,2026-12-28,06:00 PM,TBL @ CAR,Sebastian Aho,CAR,C,8478427,6.56,1424,NA,NA,NA,NA,62,10.6,0.373,19.3,NA,C
