@@ -1,12 +1,12 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020636,Beckett Sennecke (ANA) 6.92%,Leo Carlsson (ANA) 6.43%,2026-12-29,09:00 PM,TOR @ ANA,Cutter Gauthier,ANA,L,8483445,10.33,868,NA,NA,NA,NA,58.5,17.7,0.584,20.2,NA,A+
-2,2026020627,Tim Stützle (OTT) 6.08%,Shane Pinto (OTT) 5.29%,2026-12-29,06:00 PM,DAL @ OTT,Wyatt Johnston,DAL,C,8482740,9.46,957,NA,NA,NA,NA,50.8,18.6,0.49,19.6,NA,A
-3,2026020633,Martin Necas (COL) 5.79%,Artturi Lehkonen (COL) 5.65%,2026-12-29,08:00 PM,STL @ COL,Nathan MacKinnon,COL,C,8477492,8.48,1080,NA,NA,NA,NA,59.9,14.2,0.564,19.8,NA,B
-4,2026020629,Lucas Raymond (DET) 6.26%,Mika Zibanejad (NYR) 5.99%,2026-12-29,06:00 PM,DET @ NYR,Alex DeBrincat,DET,R,8479337,8.3,1106,NA,NA,NA,NA,52.6,15.8,0.41,16.8,NA,B
-5,2026020628,Jake Guentzel (TBL) 7.06%,Brandon Hagel (TBL) 6.84%,2026-12-29,06:00 PM,NSH @ TBL,Nikita Kucherov,TBL,R,8476453,7.72,1196,NA,NA,NA,NA,55,14,0.453,21.9,NA,B
-6,2026020626,Nick Suzuki (MTL) 7.13%,Matthew Knies (CBJ) 5.31%,2026-12-29,06:00 PM,CBJ @ MTL,Cole Caufield,MTL,R,8481540,7.65,1207,NA,NA,NA,NA,54,14.2,0.462,17.8,NA,B
-7,2026020632,Will Smith (SJS) 5.97%,Joel Farabee (CGY) 5.34%,2026-12-29,07:00 PM,SJS @ CGY,Macklin Celebrini,SJS,C,8484801,7.36,1259,NA,NA,NA,NA,48.9,15.1,0.45,21.6,NA,C
-8,2026020631,Mitch Marner (VGK) 6.8%,Mark Stone (VGK) 6.41%,2026-12-29,07:00 PM,VGK @ CHI,Jack Eichel,VGK,C,8478403,7.25,1280,NA,NA,NA,NA,58.6,12.4,0.308,21.9,NA,C
-9,2026020634,Dylan Guenther (UTA) 5.96%,Nico Hischier (NJD) 5.79%,2026-12-29,08:00 PM,NJD @ UTA,Jack Hughes,NJD,C,8481559,6.84,1363,NA,NA,NA,NA,51.8,13.2,0.414,21,NA,C
-10,2026020630,Andrei Svechnikov (CAR) 6.25%,Jackson Blake (CAR) 5.68%,2026-12-29,06:00 PM,CAR @ PIT,Sebastian Aho,CAR,C,8478427,6.53,1431,NA,NA,NA,NA,61.7,10.6,0.373,19.3,NA,C
-11,2026020635,Matvei Michkov (PHI) 5.07%,Jared McCann (SEA) 5%,2026-12-29,08:40 PM,PHI @ SEA,Tyson Foerster,PHI,R,8482159,5.08,1867,NA,NA,NA,NA,52.5,9.7,0.275,16.5,NA,C
+1,2026020636,Beckett Sennecke (ANA) 6.74%,Leo Carlsson (ANA) 6.65%,2026-12-29,09:00 PM,TOR @ ANA,Cutter Gauthier,ANA,L,8483445,10.39,863,NA,NA,NA,NA,58.2,17.9,0.588,20.4,NA,A+
+2,2026020627,Tim Stützle (OTT) 6.14%,Drake Batherson (OTT) 5.37%,2026-12-29,06:00 PM,DAL @ OTT,Wyatt Johnston,DAL,C,8482740,9.55,947,NA,NA,NA,NA,50.3,19,0.505,20.1,NA,A+
+3,2026020628,Jake Guentzel (TBL) 8.69%,Filip Forsberg (NSH) 6.27%,2026-12-29,06:00 PM,NSH @ TBL,Nikita Kucherov,TBL,R,8476453,9.52,951,NA,NA,NA,NA,55,17.3,0.453,21.9,NA,A+
+4,2026020633,Martin Necas (COL) 5.94%,Brock Nelson (COL) 5.82%,2026-12-29,08:00 PM,STL @ COL,Nathan MacKinnon,COL,C,8477492,8.91,1022,NA,NA,NA,NA,59.8,14.9,0.58,19.7,NA,A
+5,2026020629,Lucas Raymond (DET) 6.25%,Mika Zibanejad (NYR) 6.01%,2026-12-29,06:00 PM,DET @ NYR,Alex DeBrincat,DET,R,8479337,8.29,1107,NA,NA,NA,NA,52.5,15.8,0.41,16.8,NA,B
+6,2026020626,Nick Suzuki (MTL) 6.99%,Matthew Knies (CBJ) 5.26%,2026-12-29,06:00 PM,CBJ @ MTL,Cole Caufield,MTL,R,8481540,7.9,1166,NA,NA,NA,NA,54.5,14.5,0.457,18.5,NA,B
+7,2026020631,Mitch Marner (VGK) 6.77%,Mark Stone (VGK) 6.38%,2026-12-29,07:00 PM,VGK @ CHI,Jack Eichel,VGK,C,8478403,7.22,1286,NA,NA,NA,NA,58.3,12.4,0.308,21.9,NA,C
+8,2026020632,Will Smith (SJS) 5.84%,Joel Farabee (CGY) 5.34%,2026-12-29,07:00 PM,SJS @ CGY,Macklin Celebrini,SJS,C,8484801,7.21,1287,NA,NA,NA,NA,48.9,14.8,0.45,21.6,NA,C
+9,2026020634,Dylan Guenther (UTA) 5.95%,Timo Meier (NJD) 5.92%,2026-12-29,08:00 PM,NJD @ UTA,Jack Hughes,NJD,C,8481559,6.82,1365,NA,NA,NA,NA,51.9,13.2,0.409,21.4,NA,C
+10,2026020630,Andrei Svechnikov (CAR) 6.22%,Jackson Blake (CAR) 5.66%,2026-12-29,06:00 PM,CAR @ PIT,Sebastian Aho,CAR,C,8478427,6.5,1438,NA,NA,NA,NA,61.4,10.6,0.373,19.3,NA,C
+11,2026020635,Matvei Michkov (PHI) 5.06%,Jared McCann (SEA) 5.01%,2026-12-29,08:40 PM,PHI @ SEA,Tyson Foerster,PHI,R,8482159,5.08,1870,NA,NA,NA,NA,52.5,9.7,0.275,16.5,NA,C

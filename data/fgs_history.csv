@@ -1,7 +1,11 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
-2026-12-27,2026020613,EDM @ CBJ,1,Connor McDavid,EDM,9.12,997,NA,A,Vasily Podkolzin,4-3,L,NA
-2026-12-27,2026020614,NYR @ STL,2,Mika Zibanejad,NYR,6.33,1479,NA,C,Scott Morrow,4-2,L,NA
-2026-12-27,2026020612,PHI @ CHI,3,Tyler Bertuzzi,CHI,5.38,1759,NA,C,Tyler Bertuzzi,1-3,W,NA
+2026-12-27,2026020615,DAL @ MTL,1,Wyatt Johnston,DAL,9.8,921,NA,A+,Wyatt Johnston,2-3,W,NA
+2026-12-27,2026020613,EDM @ CBJ,2,Connor McDavid,EDM,9.12,997,NA,A,Vasily Podkolzin,4-3,L,NA
+2026-12-27,2026020618,COL @ ANA,3,Cutter Gauthier,ANA,8.74,1045,NA,A,Mikael Granlund,3-4,L,NA
+2026-12-27,2026020616,BOS @ NJD,4,Jack Hughes,NJD,7.73,1194,NA,B,Fraser Minten,4-1,L,NA
+2026-12-27,2026020614,NYR @ STL,5,Mika Zibanejad,NYR,6.33,1479,NA,C,Scott Morrow,4-2,L,NA
+2026-12-27,2026020617,OTT @ NYI,6,Tim Stützle,OTT,6.32,1483,NA,C,Andre Burakovsky,1-2,L,NA
+2026-12-27,2026020612,PHI @ CHI,7,Tyler Bertuzzi,CHI,5.38,1759,NA,C,Tyler Bertuzzi,1-3,W,NA
 2026-12-26,2026020608,WPG @ MIN,1,Kirill Kaprizov,MIN,8.37,1095,NA,B,Noah Gregor,3-2,L,NA
 2026-12-26,2026020607,DET @ NSH,2,Alex DeBrincat,DET,7.57,1222,NA,B,Mavrik Bourque,1-3,L,NA
 2026-12-26,2026020603,NJD @ BUF,3,Tage Thompson,BUF,7.36,1258,NA,C,Tage Thompson,1-5,W,NA
