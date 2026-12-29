@@ -1,5 +1,10 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
-2026-12-28,2026020619,VGK @ MIN,1,Kirill Kaprizov,MIN,7.46,1240,NA,C,Marcus Foligno,3-4,L,NA
+2026-12-28,2026020624,SJS @ WPG,1,Kyle Connor,WPG,9.51,951,NA,A+,Mason Marchment,5-0,L,NA
+2026-12-28,2026020620,DET @ BUF,2,Tage Thompson,BUF,8.33,1101,NA,B,Tage Thompson,6-2,W,NA
+2026-12-28,2026020622,EDM @ WSH,3,Connor McDavid,EDM,8.29,1107,NA,B,Connor McDavid,2-4,W,NA
+2026-12-28,2026020619,VGK @ MIN,4,Kirill Kaprizov,MIN,7.46,1240,NA,C,Marcus Foligno,3-4,L,NA
+2026-12-28,2026020621,NSH @ FLA,5,Sam Reinhart,FLA,7.25,1279,NA,C,Roman Josi,2-3,L,NA
+2026-12-28,2026020623,TBL @ CAR,6,Nikita Kucherov,TBL,6.63,1409,NA,C,Eric Robinson,2-6,L,NA
 2026-12-27,2026020615,DAL @ MTL,1,Wyatt Johnston,DAL,9.8,921,NA,A+,Wyatt Johnston,2-3,W,NA
 2026-12-27,2026020613,EDM @ CBJ,2,Connor McDavid,EDM,9.12,997,NA,A,Vasily Podkolzin,4-3,L,NA
 2026-12-27,2026020618,COL @ ANA,3,Cutter Gauthier,ANA,8.74,1045,NA,A,Mikael Granlund,3-4,L,NA
