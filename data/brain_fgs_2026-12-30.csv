@@ -1,6 +1,6 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
 1,2026020639,Leon Draisaitl (EDM) 8.97%,David Pastrnak (BOS) 6.66%,2026-12-30,06:30 PM,EDM @ BOS,Connor McDavid,EDM,C,8478402,9.34,971,NA,NA,NA,NA,51.1,18.3,0.562,23.8,NA,A
 2,2026020638,Sam Reinhart (FLA) 6.98%,Brady Tkachuk (FLA) 6.31%,2026-12-30,06:00 PM,BUF @ FLA,Tage Thompson,BUF,C,8479420,7.81,1181,NA,NA,NA,NA,44.1,17.7,0.494,20,NA,B
-3,2026020641,Auston Matthews (TOR) 6.67%,Alex Laferriere (LAK) 6.48%,2026-12-30,09:00 PM,TOR @ LAK,Adrian Kempe,LAK,R,8477960,7.4,1251,NA,NA,NA,NA,55.6,13.3,0.4,18.9,NA,C
+3,2026020641,Alex Laferriere (LAK) 6.65%,Auston Matthews (TOR) 6.61%,2026-12-30,09:00 PM,TOR @ LAK,Adrian Kempe,LAK,R,8477960,7.56,1222,NA,NA,NA,NA,56,13.5,0.406,18.6,NA,B
 4,2026020637,Matthew Schaefer (NYI) 5.03%,Ryan Leonard (WSH) 4.89%,2026-12-30,03:00 PM,WSH @ NYI,Alex Tuch,WSH,R,8477949,6.17,1520,NA,NA,NA,NA,54.4,11.4,0.419,19.4,NA,C
-5,2026020640,Jared McCann (SEA) 5.28%,Jordan Eberle (SEA) 5.21%,2026-12-30,08:30 PM,SEA @ VAN,Brock Boeser,VAN,R,8478444,5.89,1599,NA,NA,NA,NA,49.8,11.8,0.26,18.8,NA,C
+5,2026020640,Jared McCann (SEA) 5.29%,Jordan Eberle (SEA) 5.21%,2026-12-30,08:30 PM,SEA @ VAN,Brock Boeser,VAN,R,8478444,6.01,1564,NA,NA,NA,NA,49.8,12.1,0.258,19.4,NA,C

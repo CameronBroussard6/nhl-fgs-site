@@ -1,8 +1,8 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020628,Brayden Point (TBL) 7.62%,Filip Forsberg (NSH) 6.39%,2026-12-29,06:00 PM,NSH @ TBL,Nikita Kucherov,TBL,R,8476453,11.51,769,NA,NA,NA,NA,54.8,21,0.448,21.5,NA,A+
-2,2026020636,Beckett Sennecke (ANA) 6.74%,Leo Carlsson (ANA) 6.65%,2026-12-29,09:00 PM,TOR @ ANA,Cutter Gauthier,ANA,L,8483445,10.39,863,NA,NA,NA,NA,58.2,17.9,0.588,20.4,NA,A+
-3,2026020627,Tim Stützle (OTT) 6.14%,Drake Batherson (OTT) 5.37%,2026-12-29,06:00 PM,DAL @ OTT,Wyatt Johnston,DAL,C,8482740,9.55,947,NA,NA,NA,NA,50.3,19,0.505,20.1,NA,A+
-4,2026020633,Martin Necas (COL) 5.94%,Brock Nelson (COL) 5.82%,2026-12-29,08:00 PM,STL @ COL,Nathan MacKinnon,COL,C,8477492,8.91,1022,NA,NA,NA,NA,59.8,14.9,0.58,19.7,NA,A
+1,2026020636,Beckett Sennecke (ANA) 6.74%,Leo Carlsson (ANA) 6.65%,2026-12-29,09:00 PM,TOR @ ANA,Cutter Gauthier,ANA,L,8483445,10.39,863,NA,NA,NA,NA,58.2,17.9,0.588,20.4,NA,A+
+2,2026020627,Tim Stützle (OTT) 6.14%,Drake Batherson (OTT) 5.37%,2026-12-29,06:00 PM,DAL @ OTT,Wyatt Johnston,DAL,C,8482740,9.55,947,NA,NA,NA,NA,50.3,19,0.505,20.1,NA,A+
+3,2026020633,Martin Necas (COL) 5.94%,Brock Nelson (COL) 5.82%,2026-12-29,08:00 PM,STL @ COL,Nathan MacKinnon,COL,C,8477492,8.91,1022,NA,NA,NA,NA,59.8,14.9,0.58,19.7,NA,A
+4,2026020628,Brandon Hagel (TBL) 7.84%,Filip Forsberg (NSH) 6.5%,2026-12-29,06:00 PM,NSH @ TBL,Nikita Kucherov,TBL,R,8476453,8.6,1063,NA,NA,NA,NA,54.8,15.7,0.448,21.5,NA,A
 5,2026020629,Lucas Raymond (DET) 6.59%,Mika Zibanejad (NYR) 5.99%,2026-12-29,06:00 PM,DET @ NYR,Alex DeBrincat,DET,R,8479337,8.15,1126,NA,NA,NA,NA,52.7,15.5,0.406,16.7,NA,B
 6,2026020626,Nick Suzuki (MTL) 6.99%,Matthew Knies (CBJ) 5.26%,2026-12-29,06:00 PM,CBJ @ MTL,Cole Caufield,MTL,R,8481540,7.9,1166,NA,NA,NA,NA,54.5,14.5,0.457,18.5,NA,B
 7,2026020632,Will Smith (SJS) 5.96%,Joel Farabee (CGY) 5.33%,2026-12-29,07:00 PM,SJS @ CGY,Macklin Celebrini,SJS,C,8484801,7.24,1281,NA,NA,NA,NA,49.1,14.8,0.455,21.4,NA,C
