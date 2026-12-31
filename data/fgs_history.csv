@@ -1,4 +1,5 @@
 date,game_id,game,day_rank,pick,pick_team,model_pct,fair_odds,book_odds,tier,actual_first_scorer,final_score,result,profit_units
+2026-12-30,2026020637,WSH @ NYI,1,Alex Tuch,WSH,6.17,1520,NA,C,Emil Heineman,4-2,L,NA
 2026-12-29,2026020636,TOR @ ANA,1,Cutter Gauthier,ANA,10.39,863,NA,A+,Easton Cowan,5-2,L,NA
 2026-12-29,2026020627,DAL @ OTT,2,Wyatt Johnston,DAL,9.55,947,NA,A+,Shane Pinto,2-5,L,NA
 2026-12-29,2026020633,STL @ COL,3,Nathan MacKinnon,COL,8.91,1022,NA,A,Nicolas Roy,3-5,L,NA

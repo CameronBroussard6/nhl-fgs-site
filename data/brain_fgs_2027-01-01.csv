@@ -1,0 +1,6 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020652,Jack Hughes (NJD) 6.73%,Timo Meier (NJD) 5.82%,2027-01-01,03:00 PM,NJD @ ANA,Cutter Gauthier,ANA,L,8483445,8.6,1062,NA,NA,NA,NA,48.4,17.8,0.582,19.8,NA,A
+2,2026020654,Matt Boldy (MIN) 7.61%,Sidney Crosby (PIT) 5.62%,2027-01-01,05:00 PM,MIN @ PIT,Kirill Kaprizov,MIN,L,8478864,7.73,1193,NA,NA,NA,NA,55.1,14.1,0.526,20.9,NA,B
+3,2026020653,Will Smith (SJS) 6.09%,Ivar Stenberg (SJS) 5.02%,2027-01-01,03:00 PM,PHI @ SJS,Macklin Celebrini,SJS,C,8484801,7.32,1265,NA,NA,NA,NA,49.8,14.7,0.45,20.9,NA,C
+4,2026020651,Frank Nazar (CHI) 5.95%,Tyler Bertuzzi (CHI) 5.91%,2027-01-01,02:00 PM,BOS @ CHI,David Pastrnak,BOS,R,8477956,7.18,1292,NA,NA,NA,NA,52.7,13.6,0.351,19.8,NA,C
+5,2026020650,Sam Reinhart (FLA) 6.55%,Steven Stamkos (NSH) 6.48%,2027-01-01,01:00 PM,FLA @ NSH,Filip Forsberg,NSH,L,8476887,7.14,1300,NA,NA,NA,NA,47.6,15,0.406,21.9,NA,C
