@@ -1,9 +1,9 @@
 rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
-1,2026020664,Roope Hintz (DAL) 6.28%,Jamie Benn (DAL) 5.04%,2027-01-02,07:00 PM,CHI @ DAL,Wyatt Johnston,DAL,C,8482740,12.42,705,NA,NA,NA,NA,62.2,20,0.52,20.9,NA,A+
-2,2026020662,Mark Scheifele (WPG) 6.41%,Cole Perfetti (WPG) 4.69%,2027-01-02,06:00 PM,CGY @ WPG,Kyle Connor,WPG,L,8478398,9.72,929,NA,NA,NA,NA,53.8,18.1,0.513,21.7,NA,A+
-3,2026020655,Leon Draisaitl (EDM) 8.16%,Alex DeBrincat (DET) 8.12%,2027-01-02,02:30 PM,EDM @ DET,Connor McDavid,EDM,C,8478402,8.62,1060,NA,NA,NA,NA,47.1,18.3,0.557,23.8,NA,A
-4,2026020657,Tage Thompson (BUF) 8.17%,Brayden Point (TBL) 6.64%,2027-01-02,06:00 PM,BUF @ TBL,Jake Guentzel,TBL,C,8477404,8.42,1087,NA,NA,NA,NA,54.2,15.6,0.439,18.7,NA,B
-5,2026020661,Matt Boldy (MIN) 8.22%,Joel Eriksson Ek (MIN) 6.02%,2027-01-02,06:00 PM,STL @ MIN,Kirill Kaprizov,MIN,L,8478864,8.35,1098,NA,NA,NA,NA,60.4,13.8,0.526,20.9,NA,B
+1,2026020664,Roope Hintz (DAL) 6.22%,Jamie Benn (DAL) 5.03%,2027-01-02,07:00 PM,CHI @ DAL,Wyatt Johnston,DAL,C,8482740,12.95,672,NA,NA,NA,NA,62.1,20.9,0.535,21.1,NA,A+
+2,2026020662,Mark Scheifele (WPG) 6.58%,Matt Coronato (CGY) 4.7%,2027-01-02,06:00 PM,CGY @ WPG,Kyle Connor,WPG,L,8478398,9.71,930,NA,NA,NA,NA,53.3,18.2,0.508,22.1,NA,A+
+3,2026020655,Alex DeBrincat (DET) 8.12%,Leon Draisaitl (EDM) 8.1%,2027-01-02,02:30 PM,EDM @ DET,Connor McDavid,EDM,C,8478402,8.56,1068,NA,NA,NA,NA,47.1,18.2,0.557,23.8,NA,A
+4,2026020661,Matt Boldy (MIN) 8.22%,Joel Eriksson Ek (MIN) 6.02%,2027-01-02,06:00 PM,STL @ MIN,Kirill Kaprizov,MIN,L,8478864,8.35,1098,NA,NA,NA,NA,60.4,13.8,0.526,20.9,NA,B
+5,2026020657,Brandon Hagel (TBL) 7.91%,Jake Guentzel (TBL) 7.55%,2027-01-02,06:00 PM,BUF @ TBL,Tage Thompson,BUF,C,8479420,8.17,1125,NA,NA,NA,NA,45.8,17.8,0.489,19.6,NA,B
 6,2026020666,Nick Schmaltz (UTA) 6.45%,Logan Cooley (UTA) 6.38%,2027-01-02,09:00 PM,VAN @ UTA,Dylan Guenther,UTA,R,8482699,7.75,1191,NA,NA,NA,NA,61.2,12.7,0.402,17.6,NA,B
 7,2026020663,Auston Matthews (TOR) 7.08%,Will Smith (SJS) 6.31%,2027-01-02,06:00 PM,TOR @ SJS,Macklin Celebrini,SJS,C,8484801,7.59,1218,NA,NA,NA,NA,51.6,14.7,0.45,20.9,NA,B
 8,2026020667,Mark Stone (VGK) 5.44%,Jack Eichel (VGK) 5.42%,2027-01-02,09:00 PM,COL @ VGK,Nathan MacKinnon,COL,C,8477492,7.27,1276,NA,NA,NA,NA,50.4,14.4,0.578,19,NA,C
