@@ -1,0 +1,6 @@
+rank,game_id,pick2,pick3,date,start_time_ct,game,pick,pick_team,pick_pos,pick_id,model_pct,fair_odds,book_odds,book,edge_pct,ev_per_unit,team_first_pct,share_of_team_first_pct,gpg,toi,injury_status,tier
+1,2026020672,Leo Carlsson (ANA) 6.46%,Beckett Sennecke (ANA) 6.37%,2027-01-03,07:00 PM,PHI @ ANA,Cutter Gauthier,ANA,L,8483445,9.9,910,NA,NA,NA,NA,55.3,17.9,0.577,20,NA,A+
+2,2026020669,Leon Draisaitl (EDM) 8.74%,Sidney Crosby (PIT) 6.43%,2027-01-03,02:00 PM,EDM @ PIT,Connor McDavid,EDM,C,8478402,9.23,983,NA,NA,NA,NA,50.8,18.2,0.557,23.8,NA,A
+3,2026020670,Alexis Lafrenière (NYR) 6.32%,Pavel Dorofeyev (NYR) 5.8%,2027-01-03,05:00 PM,CBJ @ NYR,Mika Zibanejad,NYR,C,8476459,6.46,1448,NA,NA,NA,NA,52.4,12.3,0.352,21.5,NA,C
+4,2026020671,Dylan Holloway (STL) 6.03%,Matt Coronato (CGY) 4.82%,2027-01-03,06:00 PM,CGY @ STL,Jimmy Snuggerud,STL,R,8483516,6.3,1488,NA,NA,NA,NA,52.1,12.1,0.383,17.9,NA,C
+5,2026020673,Jordan Eberle (SEA) 5.85%,Brock Boeser (VAN) 5.55%,2027-01-03,07:00 PM,VAN @ SEA,Jared McCann,SEA,L,8477955,5.93,1586,NA,NA,NA,NA,54.3,10.9,0.322,17.4,NA,C
